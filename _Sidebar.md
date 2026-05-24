@@ -11,11 +11,9 @@
 
 ### Documentación
 
-* [Plantilla de Historias de Usuario y Criterios de Aceptación](Plantilla-de-Historias-de-Usuario)
-* [Documento IEEE830](Documento-IEEE830)
-* [Documento ABP](https://docs.google.com/document/d/1OUSLICzJ_dkvC_BaxVqIXziHf8pxrnL1/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
-* [Documento al Sistema de BRANCHING](https://docs.google.com/document/d/1cgx2FdmPZhAnAY_hD2D8Yo9cYXrAaTJoYvzRMMDb-SY/edit?usp=sharing)
-* [Documento de Definición del Done](https://docs.google.com/document/d/1tghBnIu9vK4OEnaTXSyaLk9Zgv3lDkFR36KztSQYt6k/edit?usp=sharing)
-* [Diagrama DER - Gestor Eventos Culturales](Documentacion-diseño-base-de-datos)
-* [Diagramas de la aplicación - Gestor Eventos Culturales](Documentacion-diseño-base-de-datos)
+* [Plantilla de Historias de Usuario y Criterios de Aceptación](https://docs.google.com/spreadsheets/d/1d-ItJ4jNcuzZvnFYtofN_XS-fupqxXLT/edit?gid=1014978083#gid=1014978083)
+* [Documento ABP](https://docs.google.com/document/d/1uzroWljwj9V_HSZIAsRFY6ARcKLk77agamywCwMoaOI/edit?tab=t.0)
+* [Documento al Sistema de BRANCHING]()
+* [Documento de Definición del Done](https://docs.google.com/document/d/1U-Z-5IYXlESz9Fe6li7jTja-GAEhyOVtCTOtvCFoDAc/edit?tab=t.0#heading=h.u9we4zp8tvbb)
+* [Diagramas de la aplicación - PROA Conecta](Diagramas)
 * [Documentacion de ceremonias](Documentacion-de-ceremonias)
