@@ -1,1 +1,1 @@
-Bienvenidos a ProyectoProa wiki!
+Bienvenidos a PROA Conecta wiki!
