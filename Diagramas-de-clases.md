@@ -1,1 +1,1 @@
-[Diagrama de clases](https://app.diagrams.net/#G1_AMHqWoW1h4qrUHUqCxvDXnTlO0AvIiI#%7B%22pageId%22%3A%22xGbI_Ut2NBWQhWgXm9m3%22%7D)
+Link del documento: [Diagrama de clases](https://app.diagrams.net/#G1_AMHqWoW1h4qrUHUqCxvDXnTlO0AvIiI#%7B%22pageId%22%3A%22xGbI_Ut2NBWQhWgXm9m3%22%7D)
