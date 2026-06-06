@@ -101,18 +101,7 @@ Se concluye que PROA Conecta posee un impacto ambiental bajo debido a que se tra
 | Optimización del código | Disminuye procesamiento innecesario y consumo energético. |
 | Reuniones virtuales | Reduce traslados y emisiones indirectas de CO₂. |
 
-## Tecnologías Limpias Utilizadas
-
-- Docker
-- GitHub
-- GitHub Wiki
-- Angular
-- Django REST Framework
-- PostgreSQL
-- MongoDB
-- Servicios Cloud Free Tier
-
-Estas herramientas permiten maximizar el aprovechamiento de recursos tecnológicos minimizando el impacto ambiental.
+Además, el proyecto adopta principios de Green IT, utilizando herramientas open source y aprovechando recursos computacionales de manera eficiente.
 
 ---
 
