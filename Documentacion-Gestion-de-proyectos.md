@@ -9,19 +9,9 @@ A partir de los riesgos identificados durante el Sprint 0, se definieron las sig
 
 | Riesgo | Probabilidad | Impacto | Tipo de Mantenimiento | Plan de Mitigación | Herramientas |
 |----------|------------|---------|----------------------|-------------------|-------------|
-| Problemas de integración Frontend/Backend | Media | Alta | Preventivo | Realizar pruebas de integración desde el Sprint 1, validar contratos de API y revisar continuamente la comunicación entre Angular y Django. | Postman, GitHub Actions, GitHub |
+| Problemas de integración Frontend/Backend | Media | Alta | Preventivo | Realizar pruebas de integración desde el Sprint 1, validar contratos de API y revisar continuamente la comunicación entre Angular y Django. | Postman, GitHub |
 | Falta de experiencia en Docker | Media | Media | Adaptativo | Capacitación temprana del equipo, documentación técnica y pruebas periódicas de despliegue. | Docker, Docker Compose, GitHub Wiki |
 | Conflictos en Git/GitHub | Media | Media | Preventivo | Implementar estrategia de ramas, Pull Requests obligatorios y convenciones de commits. | Git, GitHub |
-
-## Procedimiento de Mantenimiento
-
-1. Identificación del riesgo o incidente.
-2. Registro en el backlog técnico.
-3. Evaluación de impacto.
-4. Aplicación de la acción preventiva o correctiva.
-5. Ejecución de pruebas de validación.
-6. Documentación de la solución.
-7. Seguimiento durante Sprint Review y Retrospective.
 
 ---
 
