@@ -1,5 +1,4 @@
 # Gestión de Calidad, Mantenimiento y Sustentabilidad
-## Proyecto: PROA Conecta
 
 ---
 
