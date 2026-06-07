@@ -24,7 +24,6 @@ Garantizar que PROA Conecta cumpla los requisitos funcionales y no funcionales d
 
 | Estándar | Aplicación |
 |-----------|------------|
-| ISO/IEC 25010 | Evaluación de funcionalidad, seguridad, mantenibilidad, usabilidad y fiabilidad. |
 | Scrum | Control continuo mediante revisiones y retrospectivas. |
 | Definition of Done (DoD) | Validación de entregables antes de considerar una tarea completada. |
 | QA (Quality Assurance) | Prevención de defectos mediante buenas prácticas y revisiones. |
@@ -47,14 +46,6 @@ Garantizar que PROA Conecta cumpla los requisitos funcionales y no funcionales d
 - Validación de criterios de aceptación.
 - Corrección y seguimiento de errores detectados.
 
-## Indicadores de Calidad
-
-| Indicador | Objetivo |
-|------------|----------|
-| Cobertura de pruebas | ≥ 70% |
-| Errores críticos abiertos | 0 al finalizar cada sprint |
-| Cumplimiento de criterios de aceptación | 100% |
-| Historias completadas según DoD | 100% |
 
 ---
 
