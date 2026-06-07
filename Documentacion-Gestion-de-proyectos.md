@@ -8,9 +8,9 @@ A partir de los riesgos identificados durante el Sprint 0, se definieron las sig
 
 | Riesgo | Probabilidad | Impacto | Tipo de Mantenimiento | Plan de Mitigación | Herramientas |
 |----------|------------|---------|----------------------|-------------------|-------------|
-| Problemas de integración Frontend/Backend | Media | Alta | Preventivo | Realizar pruebas de integración desde el Sprint 1, validar contratos de API y revisar continuamente la comunicación entre Angular y Django. | Postman, GitHub |
-| Falta de experiencia en Docker | Media | Media | Adaptativo | Capacitación temprana del equipo, documentación técnica y pruebas periódicas de despliegue. | Docker, Docker Compose, GitHub Wiki |
-| Conflictos en Git/GitHub | Media | Media | Preventivo | Implementar estrategia de ramas, Pull Requests obligatorios y convenciones de commits. | Git, GitHub |
+| Problemas de integración Frontend/Backend | Media | Alta | Preventivo | Realizar pruebas de integración desde el Sprint 1, validar contratos de API y revisar continuamente la comunicación entre Angular y Django. | Postman, GitHub, Jira |
+| Falta de experiencia en Docker | Media | Media | Adaptativo | Capacitación temprana del equipo, documentación técnica y pruebas periódicas de despliegue. | Docker, Docker Compose, GitHub Wiki, Confluence |
+| Conflictos en Git/GitHub | Media | Media | Preventivo | Implementar estrategia de ramas, Pull Requests obligatorios y convenciones de commits. | Git, GitHub, GitHub Kanban |
 
 ---
 
@@ -46,6 +46,27 @@ Garantizar que PROA Conecta cumpla los requisitos funcionales y no funcionales d
 - Validación de criterios de aceptación.
 - Corrección y seguimiento de errores detectados.
 
+## Métricas de Calidad (KPIs)
+
+Para hacer medible el plan de calidad, el equipo define los siguientes indicadores de seguimiento a lo largo del desarrollo de PROA Conecta:
+
+| Métrica | Descripción | Umbral aceptable |
+|---------|-------------|-----------------|
+| Tasa de éxito del sprint | Porcentaje de historias de usuario completadas según el DoD al cierre de cada sprint. | ≥ 80% por sprint |
+| Densidad de defectos | Cantidad de bugs detectados por módulo funcional implementado. | ≤ 2 defectos por módulo en fase de testing |
+| Cobertura de criterios de aceptación | Porcentaje de criterios de aceptación validados sobre el total definido en el backlog. | 100% antes de mover una tarjeta a "Done" |
+| Tiempo medio de resolución de errores (MTTR) | Tiempo promedio entre la detección de un bug y su corrección integrada al repositorio. | ≤ 3 días para errores no críticos / ≤ 24 hs para errores críticos |
+| Pull Requests revisados | Porcentaje de PRs que pasan por revisión de al menos un integrante antes de merge. | 100% de los PRs |
+
+Estos indicadores serán registrados en el tablero Kanban de GitHub y revisados en cada Sprint Review, permitiendo detectar desvíos y aplicar acciones correctivas de forma oportuna.
+
+## Relación con la Definition of Done
+
+El Plan de Gestión de Calidad no opera de forma aislada: sus actividades de QA y QC están directamente articuladas con la Definition of Done (DoD) definida en el Sprint 0. Ninguna historia de usuario puede considerarse completada sin cumplir simultáneamente los criterios funcionales, técnicos, de calidad, de documentación y de integración establecidos en el DoD.
+
+En concreto, las actividades de QA del equipo — revisión INVEST, Pull Requests obligatorios, pruebas funcionales y trazabilidad — son los mecanismos concretos que garantizan que el DoD se cumpla en cada entrega. Las actividades de QC — pruebas unitarias, de integración y validación de criterios de aceptación — son la instancia de verificación final antes de mover una tarjeta al estado "Done" en el tablero Kanban de GitHub.
+
+Esta articulación entre el plan de calidad y el DoD asegura que los estándares no queden como declaraciones abstractas, sino que se traduzcan en acciones concretas y verificables en cada sprint.
 
 ---
 
@@ -101,4 +122,4 @@ El equipo **Los Desprogramadores** asume el compromiso de incorporar criterios d
 
 Asimismo, se implementarán acciones orientadas al cuidado ambiental mediante el uso de documentación digital, reutilización de recursos, optimización energética y reducción de residuos. Estas medidas contribuyen a desarrollar una solución tecnológica eficiente, sostenible y alineada con las buenas prácticas de la ingeniería de software.
 
-De esta manera, PROA Conecta busca generar valor para la comunidad educativa de PROA Embalse promoviendo una gestión responsable de los recursos y un enfoque de mejora continua durante todo el ciclo de vida del proyecto.
+De esta manera, PROA Conecta busca generar valor para la comunidad educativa de PROA Embalse promoviendo una gestión responsable de los recursos y un enfoque de mejora continua durante todo el ciclo de vida del proyecto. La mejora continua se implementa de forma concreta a través de las retrospectivas al cierre de cada sprint, instancia en la que el equipo revisa qué funcionó, qué debe ajustarse y qué compromisos se asumen para el siguiente ciclo. Este ciclo PDCA (Planificar → Hacer → Verificar → Actuar) opera tanto sobre la calidad del producto — a través del DoD y las métricas definidas — como sobre la sustentabilidad del proceso, revisando periódicamente las decisiones de eficiencia energética y uso de recursos adoptadas. El compromiso del equipo no es estático: se renueva y ajusta sprint a sprint, en línea con los principios del desarrollo ágil y la responsabilidad ambiental asumida.
