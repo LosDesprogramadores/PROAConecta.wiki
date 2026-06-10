@@ -4,3 +4,8 @@ Link al documento: https://lucid.app/lucidchart/ff273608-c099-41b3-b93a-4211355e
 
 ## Imagen del diagrama
 
+Para no estar duplicando información en el diagrama general, se deja de ejemplo el CRUD de gestión de usuarios
+
+<img width="802" height="383" alt="imagen" src="https://github.com/user-attachments/assets/eed09d9c-fe6f-4ff8-8384-b285b31d3a93" />
+
+
