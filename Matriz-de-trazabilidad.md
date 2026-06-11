@@ -1,4 +1,3 @@
-# Matriz de Trazabilidad de Requisitos
 
 | Requisito | Caso de Uso | Historia(s) de Usuario | Funcionalidad Implementada | Caso de Prueba |
 |---|---|---|---|---|
