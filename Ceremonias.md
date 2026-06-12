@@ -36,7 +36,7 @@ Este sprint no incluyó funcionalidades de usuario finales. El foco estuvo en es
 | Backend | DER (Diagrama Entidad-Relación) | Marcelo · Emilio |
 | Backend | Configuración Django + DRF | Marcelo |
 | Backend | Configuración PostgreSQL + Modelos iniciales | Marcelo · Alan · Tomás |
-| DevOps | Docker (backend, frontend, docker-compose, env vars) | Julio |
+
 
 > Ver estado actualizado en el [Milestone del repositorio](https://github.com/LosDesprogramadores/PROAConecta/milestones).
 
@@ -86,7 +86,7 @@ Primera reunión de coordinación del sprint. El equipo alineó responsabilidade
 
 **Resumen de la reunión**
 
-Primeros avances concretos en todas las áreas. Marcelo avanzó con la configuración de Django + DRF y PostgreSQL. Emilio y Marcelo tuvieron una versión preliminar del DER lista para revisión del equipo. Alan, Marcelo y Tomás comenzaron a discutir los modelos en base al DER. Tomás continuó con la estructura del proyecto Angular. Julio completó el Dockerfile del backend y comenzó el del frontend. Julio y Maxi avanzaron con los primeros wireframes en Figma. Maxi cerró la primera versión de los User Personas y comenzó a redactar los casos de uso.
+Primeros avances concretos en todas las áreas. Marcelo avanzó con la configuración de Django + DRF y PostgreSQL. Emilio y Marcelo tuvieron una versión preliminar del DER lista para revisión del equipo. Alan, Marcelo y Tomás comenzaron a discutir los modelos en base al DER. Tomás continuó con la estructura del proyecto Angular. Julio y Maxi avanzaron con los primeros wireframes en Figma. Maxi cerró la primera versión de los User Personas y comenzó a redactar los casos de uso.
 
 **Estado general:** Sin bloqueos. Buen ritmo en backend y documentación.
 
@@ -98,9 +98,9 @@ Primeros avances concretos en todas las áreas. Marcelo avanzó con la configura
 
 **Resumen de la reunión**
 
-Revisión de avance a mitad de sprint. Marcelo finalizó la configuración de Django + DRF y comenzó con los modelos en PostgreSQL junto a Alan y Tomás. Emilio y Marcelo cerraron el DER definitivo. Tomás continuó trabajando en la estructura Angular. Julio completó los Dockerfiles de backend y frontend, y trabajaba en el `docker-compose.yml`. Julio y Maxi presentaron al equipo el avance de los wireframes en Figma para recibir feedback. Maxi cerró los casos de uso y coordinó con Alan el inicio de la matriz de trazabilidad. Se acordó priorizar el cierre del `docker-compose` antes del fin del sprint.
+Revisión de avance a mitad de sprint. Marcelo finalizó la configuración de Django + DRF y comenzó con los modelos en PostgreSQL junto a Alan y Tomás. Emilio y Marcelo cerraron el DER definitivo. Tomás continuó trabajando en la estructura Angular. Julio y Maxi presentaron al equipo el avance de los wireframes en Figma para recibir feedback. Maxi cerró los casos de uso y coordinó con Alan el inicio de la matriz de trazabilidad. .
 
-**Estado general:** Leve riesgo de tiempo en Docker Compose. Sin bloqueos bloqueantes.
+**Estado general:** .
 
 ---
 
@@ -110,7 +110,7 @@ Revisión de avance a mitad de sprint. Marcelo finalizó la configuración de Dj
 
 **Resumen de la reunión**
 
-Última daily antes del cierre del sprint. Alan, Marcelo y Tomás cerraron los modelos de PostgreSQL alineados con el DER. Marcelo verificó que el entorno Django + DRF levantaba correctamente. Tomás confirmó el proyecto Angular funcional y listo para el desarrollo de componentes en el próximo sprint. Julio terminó el `docker-compose.yml` con las variables de entorno y realizó pruebas de levantamiento local del stack completo. Julio y Maxi cerraron los prototipos en Figma. Alan finalizó la matriz de trazabilidad. Maxi cerró el backlog refinado y los User Personas. El equipo confirmó que todos los entregables del sprint estaban cubiertos.
+Última daily antes del cierre del sprint. Alan, Marcelo y Tomás cerraron los modelos de PostgreSQL alineados con el DER. Marcelo verificó que el entorno Django + DRF levantaba correctamente. Tomás confirmó el proyecto Angular funcional y listo para el desarrollo de componentes en el próximo sprint. Julio y Maxi cerraron los prototipos en Figma. Alan finalizó la matriz de trazabilidad. Maxi cerró el backlog refinado y los User Personas. El equipo confirmó que todos los entregables del sprint estaban cubiertos.
 
 **Estado general:** Sprint en condiciones de Review. Sin bloqueos. Todos los entregables cubiertos.
 
