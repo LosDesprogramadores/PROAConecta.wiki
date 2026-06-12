@@ -56,8 +56,8 @@ Este sprint no incluyó funcionalidades de usuario finales. El foco estuvo en es
 
 ### Notas y acuerdos del planning
 
-- El Git Workflow acordado define las ramas: `main`, `develop` y ramas de feature por tarea (`feature/backend-setup`, `feature/models`, `feature/docker`, `feature/documentation`).
-- La **Definition of Done** acordada para todas las tareas del sprint es: código subido a GitHub, Pull Request existente, revisado por otro integrante, funciona localmente, Docker levanta correctamente, documentación actualizada, criterios de aceptación cumplidos y tarea movida a DONE en el Kanban.
+- El Git Workflow acordado define las ramas: `main`, `develop` y ramas de feature por tarea (`feature/backend-setup`, `feature/models`, `feature/documentation`).
+- La **Definition of Done** acordada para todas las tareas del sprint es: código subido a GitHub, Pull Request existente, revisado por otro integrante, funciona localmente, documentación actualizada, criterios de aceptación cumplidos y tarea movida a DONE en el Kanban.
 - Los roles del sprint son: **Maxi** como PM y Scrum Master, **Marcelo, Alan y Tomás** en Backend, **Tomás** en Frontend, **Julio** en DevOps, **Julio y Maxi** en UX/UI, **Maxi y Alan** en Documentación.
 
 ---
