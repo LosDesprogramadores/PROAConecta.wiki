@@ -1,134 +1,95 @@
 **Link del documento:** [Diagrama de clases](https://app.diagrams.net/#G1_AMHqWoW1h4qrUHUqCxvDXnTlO0AvIiI#%7B%22pageId%22%3A%22xGbI_Ut2NBWQhWgXm9m3%22%7D)
 
-## Diagrama de clases UML
+# Diagrama de Clases UML — PROA Conecta
 
-El diagrama de clases UML de PROA Conecta representa la estructura principal del sistema, incluyendo la gestión de usuarios, roles, perfiles institucionales, materias, actividades, entregas, notas, estados y notificaciones.
-También se incluye el módulo de Foro y Comentario como funcionalidad Post-MVP, es decir, prevista para una etapa futura del proyecto.
-________________________________________
+El diagrama de clases UML representa la estructura lógica del sistema PROA Conecta, organizado en módulos de usuarios, gestión académica, notificaciones y funcionalidades Post-MVP.
 
-## Relaciones de usuarios y roles
+## Usuarios y roles
 
-Relación-----Cardinalidad-----Descripción
+El módulo de usuarios modela la cuenta de acceso, los datos personales y los perfiles institucionales.
 
-Persona — Usuario	1 a 1	        Cada persona posee una cuenta de usuario para acceder al sistema.
+`Usuario` representa las credenciales y datos de autenticación.
+`Persona` almacena la información personal asociada al usuario.
+`Administrador`, `Docente` y `Estudiante` especializan a `Persona`.
+`Rol` y `UsuarioRol` permiten asignar uno o varios roles a cada usuario.
 
-Usuario — UsuarioRol	1 a 0..* 	Un usuario puede tener uno o varios roles asignados.
+Relaciones principales:
 
-Rol — UsuarioRol	1 a 0..*	Un rol puede estar asociado a múltiples usuarios mediante la clase intermedia UsuarioRol.
+* `Persona 1 ─── 1 Usuario`
+* `Usuario 1 ─── 0..* UsuarioRol`
+* `Rol 1 ─── 0..* UsuarioRol`
+* `Persona 1 ─── 0..1 Administrador`
+* `Persona 1 ─── 0..1 Docente`
+* `Persona 1 ─── 0..1 Estudiante`
 
-Docente — Persona	Herencia	Docente especializa a Persona.
+## Gestión académica
 
-Estudiante — Persona	Herencia	Estudiante especializa a Persona.
+El módulo académico concentra las entidades principales del funcionamiento educativo.
 
-Administrador — Persona	Herencia	Administrador especializa a Persona.
+`Materia` representa un espacio curricular asociado a un docente.
+`Inscripcion` vincula estudiantes con materias.
+`Material` representa recursos publicados en una materia.
+`Actividad` representa tareas o trabajos asignados.
+`Entrega` representa la entrega realizada por un estudiante.
+`Nota` almacena la calificación asociada a una entrega.
+`Estado` y `CambioEstado` registran el historial de estados de una entrega.
 
-### Criterio técnico
+Relaciones principales:
 
-La separación entre Persona y Usuario permite diferenciar los datos personales de los datos de acceso al sistema.
-La clase UsuarioRol resuelve la relación entre usuarios y roles, permitiendo asignar uno o más roles a un mismo usuario.
-________________________________________
-## Relaciones académicas
+* `Docente 1 ─── 0..* Materia`
+* `Materia 1 ─── 0..* Inscripcion`
+* `Estudiante 1 ─── 0..* Inscripcion`
+* `Materia 1 ─── 0..* Material`
+* `Materia 1 ─── 0..* Actividad`
+* `Actividad 1 ─── 0..* Entrega`
+* `Estudiante 1 ─── 0..* Entrega`
+* `Entrega 1 ─── 0..1 Nota`
+* `Entrega 1 ─── 0..* CambioEstado`
+* `Estado 1 ─── 0..* CambioEstado`
 
-Relación-----Cardinalidad------Descripción
+## Notificaciones MongoDB
 
-Docente — Materia	1 a 0..*	Un docente puede tener asignadas varias materias.
+El módulo de notificaciones se modela con clases `«MongoDB»`, ya que su persistencia corresponde a colecciones documentales.
 
-Materia — Inscripcion	1 a 0..*	Una materia puede tener múltiples estudiantes inscriptos.
+`TipoNotificacion «MongoDB»` define el catálogo de tipos de notificación.
+`Notificacion «MongoDB»` representa cada mensaje enviado a un usuario.
 
-Estudiante — Inscripcion	1 a 0..*	Un estudiante puede estar inscripto en varias materias.
+Campos clave de `Notificacion`:
 
-Materia — Material	1 a 0..*	Una materia puede tener múltiples materiales publicados.
+* `usuarioDestinoId`: usuario receptor.
+* `usuarioOrigenId`: usuario emisor, administrador, docente o sistema.
+* `tipoNotificacionCodigo`: referencia lógica al tipo de notificación.
+* `referenciaTipo` y `referenciaId`: entidad funcional asociada, por ejemplo materia, actividad, entrega o nota.
+* `alcance`: define si la notificación es individual, por materia, por rol o general.
+* `leida` y `fechaLectura`: control de lectura por destinatario.
 
-Materia — Actividad	1 a 0..*	Una materia puede tener múltiples actividades.
+Relaciones lógicas:
 
-Actividad — Entrega	1 a 0..*	Una actividad puede recibir múltiples entregas.
+* `TipoNotificacion «MongoDB» 1 - - - 0..* Notificacion «MongoDB»`
+* `Usuario - - - Notificacion «MongoDB»` como origen y destino lógico.
 
-Estudiante — Entrega	1 a 0..*	Un estudiante puede realizar múltiples entregas.
+Las relaciones con MongoDB no representan claves foráneas físicas, sino referencias lógicas mediante identificadores.
 
-Entrega — Nota	1 a 0..1	Una entrega puede no tener nota o tener una única calificación asociada.
+## Foro Post-MVP
 
-Entrega — CambioEstado	1 a 0..*	Una entrega puede registrar múltiples cambios de estado.
+El módulo de foro se define como funcionalidad Post-MVP.
 
-Estado — CambioEstado	1 a 0..*	Un estado puede estar asociado a varios registros de cambio.
+`Foro «Post-MVP»` se asocia a una materia.
+`Publicacion «Post-MVP»` representa publicaciones creadas por docentes.
+`Comentario «Post-MVP»` representa comentarios realizados por estudiantes.
 
+Relaciones principales:
 
-### Flujo académico representado
+* `Materia 1 ─── 0..* Foro «Post-MVP»`
+* `Foro «Post-MVP» 1 ─── 0..* Publicacion «Post-MVP»`
+* `Docente 1 ─── 0..* Publicacion «Post-MVP»`
+* `Publicacion «Post-MVP» 1 ─── 0..* Comentario «Post-MVP»`
+* `Estudiante 1 ─── 0..* Comentario «Post-MVP»`
 
-El modelo permite representar el flujo principal del sistema:
+## Criterios de representación
 
-1.	El docente gestiona materias.
-2.	El docente publica materiales.
-3.	El docente crea actividades.
-4.	El estudiante consulta materias y actividades.
-5.	El estudiante realiza una entrega.
-6.	El docente revisa la entrega.
-7.	El docente registra una nota o devolución.
-8.	El sistema registra cambios de estado de la entrega.
-________________________________________
-
-## Relaciones de notificaciones
-
-Relación-----Cardinalidad-----Descripción
-
-Administrador — Notificacion «MongoDB»	1 a 0..*	Un administrador puede generar múltiples notificaciones o comunicaciones.
-
-Materia — Notificacion «MongoDB»	1 a 0..*	Una materia puede generar notificaciones asociadas a actividades, materiales o novedades.
-
-TipoNotificacion — Notificacion «MongoDB»	1 a 0..*	Un tipo de notificación puede clasificar múltiples notificaciones.
-
-### Criterio técnico
-Las notificaciones se modelan como documentos en MongoDB porque representan información dinámica y orientada a eventos.
-La clase TipoNotificacion permite clasificar mensajes como:
-
-•	avisos generales;
-
-•	nuevas actividades;
-
-•	publicación de materiales;
-
-•	recordatorios;
-
-•	actualización de notas.
-
-________________________________________
-
-## Relaciones Post-MVP
-
-Relación-----Cardinalidad-----Descripción
-
-Materia — Foro «Post-MVP»	1 a 0..*	Una materia podrá tener foros asociados en una etapa futura.
-
-Foro «Post-MVP» — Comentario «Post-MVP»	1 a 0..*	Un foro podrá contener múltiples comentarios.
-
-Estudiante — Comentario «Post-MVP»	1 a 0..*	Un estudiante podrá realizar múltiples comentarios.
-
-### Alcance
-El módulo Foro «Post-MVP» y Comentario «Post-MVP» no forma parte del alcance inicial obligatorio del MVP.
-Se deja modelado como posible ampliación futura del sistema.
-________________________________________
-
-## Conclusión técnica
-
-Las relaciones definidas permiten representar el núcleo funcional de PROA Conecta:
-
-•	autenticación y acceso de usuarios;
-
-•	asignación de roles;
-
-•	perfiles institucionales;
-
-•	gestión de materias;
-
-•	publicación de materiales;
-
-•	creación de actividades;
-
-•	entregas de estudiantes;
-
-•	registro de notas;
-
-•	control de estados;
-
-•	generación de notificaciones.
-
-El modelo diferencia las entidades principales del sistema, almacenadas en una base relacional, de las notificaciones dinámicas almacenadas en MongoDB. Esta separación mantiene una estructura coherente con el alcance del MVP y permite futuras extensiones del sistema.
+* Clases azules: entidades relacionales PostgreSQL.
+* Clases `«MongoDB»`: colecciones documentales.
+* Clases `«Post-MVP»`: funcionalidades previstas fuera del alcance inicial.
+* Líneas sólidas: relaciones estructurales.
+* Líneas punteadas: referencias lógicas, no claves foráneas físicas.
