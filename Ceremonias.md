@@ -116,4 +116,34 @@ Revisión de avance a mitad de sprint. Marcelo finalizó la configuración de Dj
 
 ---
 
+
+## Sprint Retrospective — Sprint 1
+
+### ¿Qué salió bien?
+
+Durante el Sprint 1 pudimos organizarnos y avanzar con la base inicial del proyecto PROA Conecta. Se trabajó en la documentación, el backlog, los casos de uso, la matriz de trazabilidad, los wireframes en Figma, el proyecto Angular, la configuración inicial de Django y el diseño del DER.
+
+También fue positivo dividir las tareas por responsable, ya que eso permitió que cada integrante pudiera avanzar en un área concreta. Las reuniones diarias ayudaron a revisar el progreso y a mantener al equipo alineado.
+
+### ¿Qué se puede mejorar?
+
+Algunas tareas técnicas llevaron más tiempo del esperado, especialmente la configuración del backend, el DER y los modelos de base de datos. Para próximos sprints sería conveniente validar antes las decisiones técnicas para evitar cambios o retrabajo.
+
+También vimos que la documentación fue bastante extensa, por lo que deberíamos mantenerla actualizada durante el sprint y no dejarla para el final.
+
+### Impedimentos o dificultades
+
+No tuvimos bloqueos graves, pero sí identificamos algunos riesgos, como posibles problemas con Docker, conflictos en Git, integración entre Angular y Django, y la carga de tareas académicas.
+
+### Acciones para el próximo sprint
+
+Para el siguiente sprint acordamos trabajar con tareas más pequeñas, hacer Pull Requests más ordenados, revisar mejor los cambios antes de integrarlos y mantener actualizada la documentación del proyecto.
+
+También vamos a priorizar la integración progresiva entre frontend y backend para detectar problemas técnicos con más anticipación.
+
+### Para finalizar, concluímos:
+
+El Sprint 1 cumplió su objetivo principal, que fue dejar preparada la base técnica y documental del proyecto. Como equipo logramos organizarnos, repartir responsabilidades y avanzar sobre los primeros entregables. Para el próximo sprint buscaremos mejorar la coordinación técnica y reducir el retrabajo.
+
+
 *Documento generado por el equipo Los Desprogramadores — PROA Conecta · Sprint 1 · ISPC 2025*
