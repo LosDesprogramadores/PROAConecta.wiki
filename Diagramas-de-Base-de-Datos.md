@@ -8,11 +8,17 @@ El DER representa la estructura de persistencia del sistema PROA Conecta, separa
 ## Criterios de representación
 
 Azul: tablas PostgreSQL.
+
 Verde: colecciones MongoDB.
+
 Amarillo punteado: módulo Post-MVP.
+
 Línea sólida: relación mediante clave foránea.
+
 Línea punteada: referencia lógica, no FK física.
+
 PK: clave primaria.
+
 FK: clave foránea.
 
 ## Usuarios, roles y perfiles
