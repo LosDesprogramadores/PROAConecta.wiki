@@ -1,39 +1,27 @@
-# 🚀 Estrategia de Branching (Gestión de Ramas)
+🌿 Ramas Principales y de Entorno
 
-## 📌 Objetivo
+1. main (o master) 🌳
+Propósito: Rama principal de producción. Contiene exclusivamente el código estable, formalmente aprobado y congelado como línea base.
+Gobernanza: Rama protegida. Prohibido hacer commits directos o push sin revisión.
+Etiquetado: Cada incorporación se etiqueta con un Git Tag inmutable siguiendo SemVer (ej. v0.1.0-alpha, v1.0.0).
+2. release/<versión> ⚙️
 
-Establecer una estrategia colaborativa de trabajo con ramas (branches) en GitHub para organizar el desarrollo de manera eficiente, facilitar la integración de código y minimizar conflictos. Buscamos asegurar la estabilidad de la rama principal de producción y permitir un desarrollo paralelo.
+Propósito: Rama temporal de estabilización previa a un despliegue o entrega de sprint. Se utiliza para congelar el alcance (code freeze), realizar ajustes menores de configuración, corregir errores críticos y actualizar el CHANGELOG.md.
+Flujo: Se crea a partir de develop (o test). Al finalizar la estabilización, se fusiona obligatoriamente tanto en main como en develop para que las correcciones queden registradas en la línea activa.
 
----
+3. test (Staging de Integración) 🧪
+Propósito: Rama destinada a pruebas de integración entre Frontend (Angular) y Backend (Django REST Framework) en un entorno contenerizado con Docker Compose.
+Flujo: Recibe cambios integrados desde develop para validar flujos completos (autenticación, subida de archivos, WebSockets) antes de crear la rama release.
 
-## 🌿 Ramas Principales
-
-### 1. `master` (o `main`) 🌳
-* **Propósito:** Rama principal de producción. Contiene el código estable y listo para despliegue.
-* **Actualización:** **Solo se actualiza mediante `merge` desde `developer`** cuando hay una versión estable y probada. **¡No se permiten `commits` directos!**
-* **Etiquetado:** Se recomienda usar etiquetas (tags) para versiones (`v1.0.0`).
-
-### 2. `release` ⚙️
-* **Propósito:** Rama intermedia entre dev y master. Se usa para estabilizar la versión que se va a desplegar, corregir errores críticos, preparar documentación y pruebas finales.
-* **Actualización:** Se crea a partir de developer cuando se quiere preparar una nueva versión estable.
-* **Fusión:** Cuando la versión está lista, se hace merge a master y opcionalmente a developer si se hicieron ajustes en release.
-* **Etiquetado:** cada release deberá tener un número de versión (v1.0.0, v1.1.0, etc.).
-
-### 3. `developer` ⚙️
-* **Propósito:** Rama de integración y desarrollo. Aquí se consolidan todas las nuevas funcionalidades y correcciones del equipo.
-* **Actualización:** Cada integrante hace `merge` de las ramas Frontend o Backend aquí.
-
----
-
-## 🧑‍💻 Ramas de Desarrollo Personales (Feature Branches)
-
-Estas ramas son donde cada miembro del equipo trabaja de forma aislada en sus tareas o funcionalidades específicas.
-
-Para este proyecto estas ramas se trabajan solo de forma locales.
-
-**Características:**
-* **Propósito:** Desarrollo individual de funcionalidades o correcciones de errores.
-* **Trabajo:** Se trabaja de forma local y se suben regularmente a GitHub.
-* **Integración:** Una vez que una funcionalidad está completa y probada, se abre un **Pull Request (PR)** desde esta rama personal hacia `frontend o backend` para su revisión y `merge`.
-
----
+4. develop 🛠️
+Propósito: Rama central de integración continua. Refleja el estado del avance global del equipo.
+Actualización: Recibe los merges provenientes de las ramas feature/* tras la aprobación de sus respectivos Pull Requests.
+🧑‍💻 Ramas de Funcionalidad (feature/*) y Flujo de Trabajo Local
+Propósito: Desarrollo aislado de Historias de Usuario, casos de uso o corrección de defectos específicos (ej. feature/CU11-crear-actividades, feature/auth-roles).
+Origen: Se ramifican siempre a partir de develop.
+Desarrollo Local: Cada integrante trabaja y prueba sus cambios de forma individual en su entorno local (evitando ensuciar el repositorio remoto con commits intermedios).
+Integración remota (Pull Request):
+Al finalizar y probar la funcionalidad localmente, el integrante sube su rama feature al repositorio remoto en GitHub.
+Abre un Pull Request (PR) hacia la rama develop.
+Se realiza una revisión de código (Code Review) por al menos un compañero del equipo.
+Una vez aprobado el PR y superados los checks, se realiza el merge hacia develop y se elimina la rama remota feature.
