@@ -1,29 +1,26 @@
-**Ceremonias de Scrum**
-Aquí vas a encontrar información clara y organizada sobre las principales ceremonias que guían nuestro proceso de desarrollo ágil, su propósito, frecuencia y cómo las aplicamos dentro del proyecto Proa Conecta.
+# 📋 Ceremonias de Scrum — PROA Conecta
 
-
-# Ceremonias Scrum — Sprint 1
-
-## Sprint Planning
-
-📅 **Fecha:** 28 de mayo de 2026
-⏱ **Duración:** 60 minutos
-👥 **Participantes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
-🔗 **Presentación:** [Sprint Planning — PROA Conecta Sprint 1](https://docs.google.com/presentation/d/1zzy_9W07TDYSHjrCCHYr1Wxmo0elgLsy/edit?usp=sharing&ouid=104279174511288832774&rtpof=true&sd=true) *(reemplazar con el link real del repo)*
+Aquí vas a encontrar información clara y organizada sobre las principales ceremonias que guían nuestro proceso de desarrollo ágil, su propósito, frecuencia y cómo las aplicamos dentro del proyecto PROA Conecta.
 
 ---
 
-### Sprint Goal
+## Sprint 1
+
+### Sprint Planning
+
+📅 **Fecha:** 28 de mayo de 2026  
+⏱ **Duración:** 60 minutos  
+👥 **Participantes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
+
+#### Sprint Goal
 
 > Construir la base técnica y documental inicial de PROA Conecta para permitir el desarrollo incremental del sistema en futuros sprints.
 
 **Metodología:** Scrum · **Duración:** 3 semanas
 
----
+#### Ítems del backlog seleccionados
 
-### Ítems del backlog seleccionados para el Sprint
-
-Este sprint no incluyó funcionalidades de usuario finales. El foco estuvo en establecer la infraestructura técnica, la documentación base del proyecto y los primeros prototipos UX. Los ítems trabajados fueron:
+Este sprint no incluyó funcionalidades de usuario finales. El foco estuvo en establecer la infraestructura técnica, la documentación base del proyecto y los primeros prototipos UX.
 
 | Área | Entregable | Responsable |
 |---|---|---|
@@ -37,12 +34,7 @@ Este sprint no incluyó funcionalidades de usuario finales. El foco estuvo en es
 | Backend | Configuración Django + DRF | Marcelo |
 | Backend | Configuración PostgreSQL + Modelos iniciales | Marcelo · Alan · Tomás |
 
-
-> Ver estado actualizado en el [Milestone del repositorio](https://github.com/LosDesprogramadores/PROAConecta/milestones).
-
----
-
-### Riesgos e impedimentos identificados
+#### Riesgos e impedimentos identificados
 
 | Riesgo | Estrategia de mitigación |
 |---|---|
@@ -52,98 +44,235 @@ Este sprint no incluyó funcionalidades de usuario finales. El foco estuvo en es
 | Integración Angular / Django | Integración incremental y gradual desde el inicio |
 | Sobrecarga documental | Distribución clara por responsable desde el planning |
 
----
-
-### Notas y acuerdos del planning
+#### Notas y acuerdos del planning
 
 - El Git Workflow acordado define las ramas: `main`, `develop` y ramas de feature por tarea (`feature/backend-setup`, `feature/models`, `feature/documentation`).
-- La **Definition of Done** acordada para todas las tareas del sprint es: código subido a GitHub, Pull Request existente, revisado por otro integrante, funciona localmente, documentación actualizada, criterios de aceptación cumplidos y tarea movida a DONE en el Kanban.
-- Los roles del sprint son: **Maxi** como PM y Scrum Master, **Marcelo, Alan y Tomás** en Backend, **Tomás** en Frontend, **Julio** en DevOps, **Julio y Maxi** en UX/UI, **Maxi y Alan** en Documentación.
+- La **Definition of Done** acordada para todas las tareas es: código subido a GitHub, Pull Request existente, revisado por otro integrante, funciona localmente, documentación actualizada, criterios de aceptación cumplidos y tarea movida a DONE en el Kanban.
+- Roles del sprint:
+  - **PM/Scrum Master:** Maxi
+  - **Backend:** Marcelo, Alan, Tomás
+  - **Frontend:** Tomás
+  - **DevOps:** Julio
+  - **UX/UI:** Julio, Maxi
+  - **Documentación:** Maxi, Alan
 
 ---
 
-## Daily Scrums
+### Daily Scrums — Sprint 1
 
 Cada Daily Scrum tuvo una duración aproximada de 15 minutos y siguió el formato estándar: ¿Qué hice desde la última daily? · ¿Qué voy a hacer hoy? · ¿Tengo algún bloqueo?
 
----
-
-### Daily 1 — 02/05/2025
+#### Daily 1 — 02/05/2025
 
 **Presentes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
 
-**Resumen de la reunión**
-
-Primera reunión de coordinación del sprint. El equipo alineó responsabilidades y arrancó con las tareas de setup. Marcelo comenzó la investigación para la configuración de Django + DRF. Emilio y Marcelo iniciaron el relevamiento para armar el DER. Tomás levantó el proyecto Angular y organizó la estructura inicial de carpetas. Julio investigó la configuración de Docker para el entorno de desarrollo local. Julio y Maxi coordinaron el inicio del trabajo en Figma para los wireframes. Maxi arrancó con el refinamiento del backlog y la revisión INVEST de las historias de usuario.
+Primera reunión de coordinación del sprint. El equipo alineó responsabilidades y arrancó con las tareas de setup:
+- Marcelo comenzó la investigación para la configuración de Django + DRF
+- Emilio y Marcelo iniciaron el relevamiento para armar el DER
+- Tomás levantó el proyecto Angular y organizó la estructura inicial de carpetas
+- Julio investigó la configuración de Docker para el entorno de desarrollo local
+- Julio y Maxi coordinaron el inicio del trabajo en Figma para los wireframes
+- Maxi arrancó con el refinamiento del backlog y la revisión INVEST de las historias de usuario
 
 **Estado general:** Sin bloqueos. El equipo en etapa de setup y planificación técnica.
 
----
-
-### Daily 2 — 06/05/2025
+#### Daily 2 — 06/05/2025
 
 **Presentes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
 
-**Resumen de la reunión**
-
-Primeros avances concretos en todas las áreas. Marcelo avanzó con la configuración de Django + DRF y PostgreSQL. Emilio y Marcelo tuvieron una versión preliminar del DER lista para revisión del equipo. Alan, Marcelo y Tomás comenzaron a discutir los modelos en base al DER. Tomás continuó con la estructura del proyecto Angular. Julio y Maxi avanzaron con los primeros wireframes en Figma. Maxi cerró la primera versión de los User Personas y comenzó a redactar los casos de uso.
+Primeros avances concretos en todas las áreas:
+- Marcelo avanzó con la configuración de Django + DRF y PostgreSQL
+- Emilio y Marcelo tuvieron una versión preliminar del DER lista para revisión
+- Alan, Marcelo y Tomás comenzaron a discutir los modelos en base al DER
+- Tomás continuó con la estructura del proyecto Angular
+- Julio y Maxi avanzaron con los primeros wireframes en Figma
+- Maxi cerró la primera versión de los User Personas y comenzó a redactar los casos de uso
 
 **Estado general:** Sin bloqueos. Buen ritmo en backend y documentación.
 
----
-
-### Daily 3 — 14/05/2025
+#### Daily 3 — 14/05/2025
 
 **Presentes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
 
-**Resumen de la reunión**
+Revisión de avance a mitad de sprint:
+- Marcelo finalizó la configuración de Django + DRF y comenzó con los modelos en PostgreSQL junto a Alan y Tomás
+- Emilio y Marcelo cerraron el DER definitivo
+- Tomás continuó trabajando en la estructura Angular
+- Julio y Maxi presentaron al equipo el avance de los wireframes en Figma para recibir feedback
+- Maxi cerró los casos de uso y coordinó con Alan el inicio de la matriz de trazabilidad
 
-Revisión de avance a mitad de sprint. Marcelo finalizó la configuración de Django + DRF y comenzó con los modelos en PostgreSQL junto a Alan y Tomás. Emilio y Marcelo cerraron el DER definitivo. Tomás continuó trabajando en la estructura Angular. Julio y Maxi presentaron al equipo el avance de los wireframes en Figma para recibir feedback. Maxi cerró los casos de uso y coordinó con Alan el inicio de la matriz de trazabilidad. .
+**Estado general:** Buen progreso. Sin bloqueos.
 
-**Estado general:** .
-
----
-
-### Daily 4 — 18/05/2025
+#### Daily 4 — 18/05/2025
 
 **Presentes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
 
-**Resumen de la reunión**
-
-Última daily antes del cierre del sprint. Alan, Marcelo y Tomás cerraron los modelos de PostgreSQL alineados con el DER. Marcelo verificó que el entorno Django + DRF levantaba correctamente. Tomás confirmó el proyecto Angular funcional y listo para el desarrollo de componentes en el próximo sprint. Julio y Maxi cerraron los prototipos en Figma. Alan finalizó la matriz de trazabilidad. Maxi cerró el backlog refinado y los User Personas. El equipo confirmó que todos los entregables del sprint estaban cubiertos.
+Última daily antes del cierre del sprint:
+- Alan, Marcelo y Tomás cerraron los modelos de PostgreSQL alineados con el DER
+- Marcelo verificó que el entorno Django + DRF levantaba correctamente
+- Tomás confirmó el proyecto Angular funcional y listo para el desarrollo de componentes
+- Julio y Maxi cerraron los prototipos en Figma
+- Alan finalizó la matriz de trazabilidad
+- Maxi cerró el backlog refinado y los User Personas
+- El equipo confirmó que todos los entregables del sprint estaban cubiertos
 
 **Estado general:** Sprint en condiciones de Review. Sin bloqueos. Todos los entregables cubiertos.
 
 ---
 
+### Sprint Retrospective — Sprint 1
 
-## Sprint Retrospective — Sprint 1
+#### ¿Qué salió bien?
 
-### ¿Qué salió bien?
+- Se logró organizarse y avanzar con la base inicial del proyecto PROA Conecta
+- Se trabajó con éxito en documentación, backlog, casos de uso, matriz de trazabilidad, wireframes, proyecto Angular, configuración de Django y diseño del DER
+- Dividir las tareas por responsable permitió que cada integrante avanzara en un área concreta
+- Las reuniones diarias ayudaron a revisar el progreso y mantener al equipo alineado
 
-Durante el Sprint 1 pudimos organizarnos y avanzar con la base inicial del proyecto PROA Conecta. Se trabajó en la documentación, el backlog, los casos de uso, la matriz de trazabilidad, los wireframes en Figma, el proyecto Angular, la configuración inicial de Django y el diseño del DER.
+#### ¿Qué se puede mejorar?
 
-También fue positivo dividir las tareas por responsable, ya que eso permitió que cada integrante pudiera avanzar en un área concreta. Las reuniones diarias ayudaron a revisar el progreso y a mantener al equipo alineado.
+- Algunas tareas técnicas llevaron más tiempo de lo esperado (backend, DER, modelos de BD)
+- La documentación fue extensa y se dejó para el final
+- Se debería validar antes las decisiones técnicas para evitar cambios o retrabajo
+- Mantener documentación actualizada durante el sprint, no al final
 
-### ¿Qué se puede mejorar?
+#### Impedimentos o dificultades
 
-Algunas tareas técnicas llevaron más tiempo del esperado, especialmente la configuración del backend, el DER y los modelos de base de datos. Para próximos sprints sería conveniente validar antes las decisiones técnicas para evitar cambios o retrabajo.
+No hubo bloqueos graves, pero se identificaron riesgos: posibles problemas con Docker, conflictos en Git, integración entre Angular y Django, y carga de tareas académicas.
 
-También vimos que la documentación fue bastante extensa, por lo que deberíamos mantenerla actualizada durante el sprint y no dejarla para el final.
+#### Acciones para el próximo sprint
 
-### Impedimentos o dificultades
+- Trabajar con tareas más pequeñas
+- Hacer Pull Requests más ordenados
+- Revisar mejor los cambios antes de integrarlos
+- Mantener actualizada la documentación del proyecto
+- Priorizar la integración progresiva entre frontend y backend para detectar problemas con anticipación
 
-No tuvimos bloqueos graves, pero sí identificamos algunos riesgos, como posibles problemas con Docker, conflictos en Git, integración entre Angular y Django, y la carga de tareas académicas.
+#### Conclusión
 
-### Acciones para el próximo sprint
+El Sprint 1 cumplió su objetivo principal de dejar preparada la base técnica y documental del proyecto. Como equipo logramos organizarnos, repartir responsabilidades y avanzar sobre los primeros entregables. Para el próximo sprint buscaremos mejorar la coordinación técnica y reducir el retrabajo.
 
-Para el siguiente sprint acordamos trabajar con tareas más pequeñas, hacer Pull Requests más ordenados, revisar mejor los cambios antes de integrarlos y mantener actualizada la documentación del proyecto.
+---
 
-También vamos a priorizar la integración progresiva entre frontend y backend para detectar problemas técnicos con más anticipación.
+## Sprint 2
 
-### Para finalizar, concluímos:
+### Sprint Planning
 
-El Sprint 1 cumplió su objetivo principal, que fue dejar preparada la base técnica y documental del proyecto. Como equipo logramos organizarnos, repartir responsabilidades y avanzar sobre los primeros entregables. Para el próximo sprint buscaremos mejorar la coordinación técnica y reducir el retrabajo.
+📅 **Fecha:** Agosto de 2026  
+⏱ **Duración:** 3 semanas  
+👥 **Participantes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
 
+#### Sprint Goal
 
-*Documento generado por el equipo Los Desprogramadores — PROA Conecta · Sprint 1 · ISPC 2025*
+> Desarrollar el núcleo funcional de PROA Conecta, permitiendo que los usuarios puedan iniciar sesión y utilizar el flujo principal del sistema (Login, Dashboard, Materias y Actividades).
+
+#### Historias de Usuario seleccionadas
+
+| US | Título | Descripción |
+|---|---|---|
+| US01 | Autenticación | Como usuario del sistema quiero iniciar sesión para acceder de forma segura a las funcionalidades correspondientes a mi rol |
+| US03 | Navegación Base | Como usuario autenticado quiero navegar entre los módulos del sistema desde cualquier pantalla |
+| US05 | Gestión de Materias | Como administrador quiero gestionar materias |
+| US09 | Gestión de Actividades | Como docente quiero crear actividades evaluables asociadas a una materia |
+
+#### Tareas técnicas por historia
+
+**US01 - Autenticación:**
+- Backend: Endpoint de login (JWT), sistema de roles (docente/alumno) en Django, configuración de PostgreSQL
+- Frontend: Login estático en Angular y preparación para consumo de API
+
+**US03 - Navegación Base:**
+- Frontend: Estructura de carpetas, layouts base (header, sidebar, footer), vista Home y Dashboard dinámico según rol
+
+**US05 - Gestión de Materias:**
+- Backend & Frontend: Modelos según DER, endpoints CRUD de Materia, vista de listado en Angular
+
+**US09 - Gestión de Actividades:**
+- Backend & Frontend: Modelos, endpoints de Actividad, vistas integradas
+
+---
+
+### Daily Scrums — Sprint 2
+
+Debido a dificultades para coordinar horarios en común, las reuniones de seguimiento se adaptaron a un formato escrito y asíncrono a través de WhatsApp.
+
+#### Daily 1
+
+**Frontend:**
+- Tomás implementó login estático y comenzó estructurar las vistas del rol estudiante junto a Emilio
+- Maxi organizó al equipo para basar el diseño en componentes reutilizables según el rol, asumiendo la vista docente
+- Julio tomó la vista de administrador
+- Maxi confirmó haber finalizado el diseño del footer
+- Emilio completó la vista home, layout principal, organizó las rutas y avanzó en el análisis del dashboard
+
+**Backend:**
+- Alan y Marcelo generaron el endpoint de Persona (gestión de roles y usuarios para dashboard admin)
+- Marcelo incorporó SimpleJWT para autenticación con refresh de 300 minutos mediante Bearer Token
+- Próximo paso: avanzar con el módulo académico, específicamente Materias
+
+**Estado general:** Sin bloqueos.
+
+#### Daily 2
+
+**Backend:** Migración de modelos a PostgreSQL y configuración de la estructura base del CRUD
+
+**Frontend:** Desarrollo de vistas de Materias y Actividades en Angular, definición de estructura de servicios HTTP (materia.service.ts, actividad.service.ts)
+
+**Estado general:** Sin bloqueos. Trabajo constante en separación de componentes y modelado de datos.
+
+#### Daily 3
+
+**Backend:** Ajustes finales en sistema de roles y validación de endpoints principales en Postman
+
+**Frontend:** Pruebas de integración del contrato de API para login (`/api/auth/login/`) con el frontend
+
+**Estado general:** Ajustando recepción del Bearer Token en Angular para mantener sesión activa.
+
+#### Daily 4
+
+**General:**
+- Tomás unificó las vistas desarrolladas
+- Maxi actualizó Plan de Gestión de la Configuración, CHANGELOG y documentó ceremonias del sprint
+- Julio realizó dockerización de emergencia tras descubrir que la entrega debía ser dockerizada
+
+**Imprevisto:** Al levantar contenedores en Docker, la base de datos (configurada localmente) no funcionaba correctamente. Tras resolver el problema, los entregables quedaron funcionales.
+
+**Estado general:** Bloqueo resuelto. Entregables listos para demostrar flujo base.
+
+---
+
+### Sprint Retrospective — Sprint 2
+
+#### ¿Qué salió bien?
+
+- ✅ Avance sólido en las vistas del frontend
+- ✅ Manejo del token implementado con éxito en backend y frontend
+- ✅ Conexión del frontend con la base de datos lograda
+- ✅ Como equipo, superamos la inercia inicial del proyecto
+
+#### ¿Qué hicimos mal?
+
+- ❌ **Falta de previsión:** No estábamos al tanto del requisito de dockerización. Julio tuvo que trabajar a último momento, causando complicaciones porque la BD estaba configurada localmente
+- ❌ Las tareas planteadas fueron muy generales y abarcativas
+- ❌ Poca comunicación e insuficiente informe de avances entre integrantes
+- ❌ Se trabajó en silos: frontend y backend como si fueran proyectos distintos
+- ❌ Dependencia de instrucciones frágiles (README con comandos largos, creación manual de entidades)
+- ❌ Faltó ajustar detalles en Figma tras las correcciones sugeridas
+
+#### Acciones para el próximo sprint
+
+- 📌 Dividir el trabajo en tareas más atómicas usando "Talles de Ropa" (S, M, L, XL)
+- 📌 Mejorar comunicación usando canales Discord pertinentes para que todo el equipo esté al tanto
+- 📌 Implementar Actas obligatorias de Discord: si hay llamadas rápidas fuera de horario, dejar resumen escrito
+- 📌 Exigir revisiones cruzadas obligatorias: al menos un compañero debe aprobar PR antes de unir código
+- 📌 Redactar commits descriptivos en el repositorio
+- 📌 Definir claramente el Criterio de "Definición de Hecho" (Definition of Done) para establecer qué significa exactamente que una tarea esté "terminada"
+
+#### Conclusión
+
+El Sprint 2 permitió desarrollar el núcleo funcional del sistema. Como equipo identificamos puntos de mejora claros en comunicación, división de tareas y previsión de requisitos técnicos. Para próximos sprints aplicaremos estas lecciones para mejorar la eficiencia y la colaboración.
+
+---
+
+**Documento generado por el equipo Los Desprogramadores — PROA Conecta · ISPC 2026**
+
