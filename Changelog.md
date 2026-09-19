@@ -79,7 +79,14 @@ El formato sigue una estructura basada en [Keep a Changelog](https://keepachange
 
 ## [0.2.0-alpha] - Septiembre 2026
 
+---
+
+## [0.2.0-alpha] - Septiembre 2026
+
 ### Added
+
+#### Base de datos y arquitectura
+- Configuración de la conexión con **MongoDB** y verificación exitosa de su funcionamiento dentro del entorno.
 
 #### Gestión de materias y contenidos
 - Implementación de endpoints en el backend para la gestión de **Unidades**.
@@ -101,6 +108,7 @@ El formato sigue una estructura basada en [Keep a Changelog](https://keepachange
 
 ### Work in Progress / Known Issues
 
+- **Modelos en MongoDB:** La conexión y pruebas iniciales con MongoDB quedaron listas, pero la definición y migración de modelos queda pendiente para el próximo sprint.
 - **Notificaciones del sistema:** Se inició el desarrollo de la sección/módulo de Notificaciones, pero su implementación aún no está completa.
 - Se continúa trabajando en la consolidación de la integración entre los servicios del backend y las vistas dinámicas del frontend.
 
