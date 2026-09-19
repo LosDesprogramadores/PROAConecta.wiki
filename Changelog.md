@@ -79,10 +79,6 @@ El formato sigue una estructura basada en [Keep a Changelog](https://keepachange
 
 ## [0.2.0-alpha] - Septiembre 2026
 
----
-
-## [0.2.0-alpha] - Septiembre 2026
-
 ### Added
 
 #### Base de datos y arquitectura
