@@ -13,7 +13,7 @@
 
 ---
 
-## 1. Planificación vs. Logros del Sprint
+### 1. Planificación vs. Logros del Sprint
 
 Durante el Sprint 2 se abordó la construcción del núcleo operativo del sistema. A continuación se detalla el cumplimiento de las Historias de Usuario (US) y sus tareas técnicas asociadas:
 
@@ -26,7 +26,7 @@ Durante el Sprint 2 se abordó la construcción del núcleo operativo del sistem
 
 ---
 
-## 2. Problemas Surgidos y Desafíos Técnicos
+### 2. Problemas Surgidos y Desafíos Técnicos
 
 > [!WARNING]
 > **Imprevisto Principal: Dockerización y Configuración de Entornos**
@@ -37,7 +37,7 @@ Durante el Sprint 2 se abordó la construcción del núcleo operativo del sistem
 
 ---
 
-## 3. Tareas Pendientes, Deuda Técnica y Causas
+### 3. Tareas Pendientes, Deuda Técnica y Causas
 
 * **Prototipado en Figma:** Faltó aplicar los ajustes finales derivados de las correcciones y sugerencias previas.
 * **Fragilidad de Entornos:** Alta dependencia de instrucciones manuales en el `README.md` (comandos extensos y creación manual de entidades).
@@ -45,7 +45,7 @@ Durante el Sprint 2 se abordó la construcción del núcleo operativo del sistem
 
 ---
 
-## 4. Lecciones Aprendidas y Acciones Correctoras (Sprint 3)
+### 4. Lecciones Aprendidas y Acciones Correctoras (Sprint 3)
 
 | Debilidades Detectadas en Retrospectiva | Acciones Comprometidas para Sprint 3 |
 | :--- | :--- |
@@ -56,7 +56,7 @@ Durante el Sprint 2 se abordó la construcción del núcleo operativo del sistem
 
 ---
 
-## 5. Cronograma y Seguimiento del Proyecto
+### 5. Cronograma y Seguimiento del Proyecto
 
 El seguimiento cronológico de las tareas, la reprogramación de semanas y el estado del backlog se encuentran documentados en el diagrama de Gantt del equipo:
 
