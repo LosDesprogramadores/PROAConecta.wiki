@@ -1,9 +1,10 @@
 # 📑 Informe de Avance de Proyecto — PROA Conecta
-## Reporte Ejecutivo de Cierre: Sprint 2
 
----
+<details>
+<summary><h2>📄 Reporte Ejecutivo de Cierre: Sprint 2</h2></summary>
 
 ### 📋 Información General
+
 | Parámetro | Detalle |
 | :--- | :--- |
 | **Proyecto** | PROA Conecta |
@@ -62,9 +63,12 @@ El seguimiento cronológico de las tareas, la reprogramación de semanas y el es
 
 📊 **[Ver Diagrama de Gantt del Proyecto (Google Sheets)](https://docs.google.com/spreadsheets/d/1t_hPGU_5z2sEl9CAk6NEPQPHgITvLz-M0Q7t7xo7rpU/edit?gid=0#gid=0)**
 
+</details>
+
 ---
 
-## Reporte Ejecutivo de Cierre: Sprint 3
+<details>
+<summary><h2>📄 Reporte Ejecutivo de Cierre: Sprint 3</h2></summary>
 
 ### 📋 Información General
 
@@ -93,10 +97,11 @@ Durante el Sprint 3 se eliminaron los datos *hardcodeados* principales y se comp
 
 ### 2. Problemas Surgidos y Desafíos Técnicos
 
-> ⚠️ **Imprevisto Principal: Integración Incompleta de Notificaciones y Módulos Avanzados**
+> [!WARNING]
+> **Imprevisto Principal: Integración Incompleta de Notificaciones y Módulos Avanzados**
 > 
 > Durante la integración final, se identificó que el módulo de **Notificaciones/Alertas del sistema** y la lógica interactiva de **entrega de Actividades** quedaron con su desarrollo iniciado pero no completamente finalizados entre frontend y backend.
->
+> 
 > **Solución/Estrategia:** Se priorizó el cierre de los CRUDs administrativos y la navegación dinámica de materias, postergando la definición de modelos en MongoDB y el módulo de notificaciones avanzadas para el Sprint 4.
 
 ---
@@ -126,6 +131,8 @@ Durante el Sprint 3 se eliminaron los datos *hardcodeados* principales y se comp
 El seguimiento cronológico de las tareas, la reprogramación de semanas y el estado del backlog se encuentran documentados en el diagrama de Gantt del equipo:
 
 📊 **[Ver Diagrama de Gantt del Proyecto (Google Sheets)](https://docs.google.com/spreadsheets/d/1t_hPGU_5z2sEl9CAk6NEPQPHgITvLz-M0Q7t7xo7rpU/edit?gid=0#gid=0)**
+
+</details>
 
 ---
 
