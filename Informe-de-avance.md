@@ -1,5 +1,5 @@
 # 📑 Informe de Avance de Proyecto — PROA Conecta
-> **Reporte Ejecutivo de Cierre: Sprint 2**
+## Reporte Ejecutivo de Cierre: Sprint 2
 
 ---
 
@@ -63,8 +63,6 @@ El seguimiento cronológico de las tareas, la reprogramación de semanas y el es
 📊 **[Ver Diagrama de Gantt del Proyecto (Google Sheets)](https://docs.google.com/spreadsheets/d/1t_hPGU_5z2sEl9CAk6NEPQPHgITvLz-M0Q7t7xo7rpU/edit?gid=0#gid=0)**
 
 ---
-
-# 📑 Informe de Avance de Proyecto — PROA Conecta
 
 ## Reporte Ejecutivo de Cierre: Sprint 3
 
