@@ -61,3 +61,74 @@ Durante el Sprint 2 se abordó la construcción del núcleo operativo del sistem
 El seguimiento cronológico de las tareas, la reprogramación de semanas y el estado del backlog se encuentran documentados en el diagrama de Gantt del equipo:
 
 📊 **[Ver Diagrama de Gantt del Proyecto (Google Sheets)](https://docs.google.com/spreadsheets/d/1t_hPGU_5z2sEl9CAk6NEPQPHgITvLz-M0Q7t7xo7rpU/edit?gid=0#gid=0)**
+
+---
+
+# 📑 Informe de Avance de Proyecto — PROA Conecta
+
+## Reporte Ejecutivo de Cierre: Sprint 3
+
+### 📋 Información General
+
+| Parámetro | Detalle |
+|---|---|
+| **Proyecto** | PROA Conecta |
+| **Periodo** | Septiembre de 2026 (Sprint 3 — 3 semanas) |
+| **Integrantes** | Alan, Marcelo, Tomás, Emilio, Julio, Maxi |
+| **Sprint Goal** | Lograr una navegación fluida y dinámica, permitiendo que los usuarios (Admin, Docente y Alumno) accedan a su contenido según su rol mediante la integración de datos reales, completando la gestión administrativa (CRUDs) y la visualización detallada de materias y unidades. |
+
+---
+
+### 1. Planificación vs. Logros del Sprint
+
+Durante el Sprint 3 se eliminaron los datos *hardcodeados* principales y se completó el panel de administración junto a la carga dinámica de contenidos académicos. A continuación se detalla el cumplimiento de las Historias de Usuario (US):
+
+| US | Título / Alcance | Implementación Técnica Realizada | Estado |
+|---|---|---|---|
+| **US01** | Autenticación y Persistencia | **Backend:** Emisión y validación de JWT adaptada para roles segmentados en endpoints protegidos.<br>**Frontend:** Implementación de `AuthGuard`, almacenamiento/refresco del Bearer Token y prevención de sesiones no autorizadas. | **COMPLETADO** |
+| **US03** | Navegación Base Dinámica | **Backend:** Endpoint de perfil/persona para retornar datos reales del usuario.<br>**Frontend:** Consumo dinámico en Header y Navbar; desuso de componentes *hardcodeados* y redirección dinámica por rol. | **COMPLETADO** |
+| **US05** | Gestión de Materias y Unidades | **Backend:** Endpoints CRUD para Materias y Unidades (`/api/materias/`, `/api/unidades/`).<br>**Frontend:** Vistas de administración en Angular para crear, listar, editar y eliminar materias, integrando notificaciones flotantes (*Toast*). | **COMPLETADO** |
+| **US02 & US04** | Gestión de Docentes y Alumnos | **Backend:** Endpoints para Personas filtrados por rol (`?rol=docente`, `?rol=alumno`).<br>**Frontend:** Formularios y tablas dinámicas con operaciones CRUD completas y alertas *Toast* para el administrador. | **COMPLETADO** |
+| **US08** | Gestión de Contenidos & MongoDB | **Backend:** Endpoints para consulta de materias asignadas, unidades y recursos. Conexión y pruebas exitosas con **MongoDB**.<br>**Frontend:** Vista detallada de materia con sus unidades y material correspondiente. | **PARCIAL**<br>*(Sin entregas activas)* |
+
+---
+
+### 2. Problemas Surgidos y Desafíos Técnicos
+
+> ⚠️ **Imprevisto Principal: Integración Incompleta de Notificaciones y Módulos Avanzados**
+> 
+> Durante la integración final, se identificó que el módulo de **Notificaciones/Alertas del sistema** y la lógica interactiva de **entrega de Actividades** quedaron con su desarrollo iniciado pero no completamente finalizados entre frontend y backend.
+>
+> **Solución/Estrategia:** Se priorizó el cierre de los CRUDs administrativos y la navegación dinámica de materias, postergando la definición de modelos en MongoDB y el módulo de notificaciones avanzadas para el Sprint 4.
+
+---
+
+### 3. Tareas Pendientes, Deuda Técnica y Causas
+
+* **Modelado en MongoDB:** Aunque se comprobó y validó la conexión técnica con la base de datos NoSQL, la creación y migración de modelos específicos quedó diferida para el próximo sprint.
+* **Ritmos de Entrega Desfasados:** Existieron tareas estancadas que retrasaron la integración general debido a la falta de comunicación sobre avances diarios.
+* **Proceso de Git/GitHub Incompleto:** Se detectaron commits de gran tamaño (no atómicos) y una falta de uso de **Pull Requests (PR)** con revisión cruzada previa a la integración de código.
+* **Módulo de Notificaciones:** Desarrollo iniciado en este sprint pero pendiente de finalización técnica.
+
+---
+
+### 4. Lecciones Aprendidas y Acciones Correctoras (Sprint 4)
+
+| Debilidades Detectadas en Retrospectiva | Acciones Comprometidas para Sprint 4 |
+|---|---|
+| ❌ Mala comunicación y falta de visibilidad diaria del trabajo. | 📌 **Visibilidad e Interacción:** Incrementar la dinámica de resolución de problemas en los canales dedicados de Discord. |
+| ❌ Tareas muy abarcativas y ritmos de entrega desfasados. | 📌 **Estimación con Talles de Ropa:** Medir e independizar tareas usando tamaños **S, M, L y XL** con plazos intermedios. |
+| ❌ Commits no atómicos y falta de Pull Requests. | 📌 **Revisiones Cruzadas Obligatorias:** Exigir al menos un visto bueno en PR antes de fusionar código nuevo a las ramas principales. |
+| ❌ Fricciones en la integración de entregables. | 📌 **Definición de Hecho (DoD) & Tiempos:** Aplicar criterios estrictos de finalización y reportar avances semanales. |
+
+---
+
+### 5. Cronograma y Seguimiento del Proyecto
+
+El seguimiento cronológico de las tareas, la reprogramación de semanas y el estado del backlog se encuentran documentados en el diagrama de Gantt del equipo:
+
+📊 **[Ver Diagrama de Gantt del Proyecto (Google Sheets)](https://docs.google.com/spreadsheets/d/1t_hPGU_5z2sEl9CAk6NEPQPHgITvLz-M0Q7t7xo7rpU/edit?gid=0#gid=0)**
+
+---
+
+**Reporte generado por el equipo Los Desprogramadores — PROA Conecta · ISPC 2026**
