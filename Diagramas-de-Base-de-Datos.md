@@ -7,13 +7,13 @@ El DER representa la estructura de persistencia del sistema PROA Conecta, separa
 
 ## Criterios de representación
 
-Azul: tablas PostgreSQL.
+Azul: tablas relacionales PostgreSQL.
 
 Verde: colecciones MongoDB.
 
 Amarillo punteado: módulo Post-MVP.
 
-Línea sólida: relación mediante clave foránea.
+Línea sólida: relación mediante clave foránea (FK).
 
 Línea punteada: referencia lógica, no FK física.
 
@@ -27,55 +27,51 @@ El módulo de usuarios modela la identidad, autenticación y perfiles institucio
 
 Entidades principales:
 
-`persona`: datos personales del usuario.
-
-`usuario`: cuenta de acceso vinculada a una persona.
+`persona`: datos personales del usuario y vinculación directa con su rol.
 
 `rol`: catálogo de roles del sistema.
 
-`usuario_rol`: tabla intermedia para asignación de roles.
+`usuario`: cuenta de acceso e identificación vinculada a una persona.
 
-`administrador`, `docente`, `estudiante`: perfiles específicos derivados de persona.
+`administrador`, `profesor`, `estudiante`: perfiles específicos derivados de persona.
 
 Relaciones principales:
 
-`persona 1 ─── 1 usuario`
+`rol 1 ─── 0..* persona`
 
-`usuario 1 ─── 0..* usuario_rol`
-
-`rol 1 ─── 0..* usuario_rol`
+`persona 1 ─── 0..* usuario`
 
 `persona 1 ─── 0..1 administrador`
 
-`persona 1 ─── 0..1 docente`
+`persona 1 ─── 0..1 profesor`
 
 `persona 1 ─── 0..1 estudiante`
 
 ## Gestión académica
 
-El módulo académico concentra las entidades necesarias para gestionar materias, inscripciones, materiales, actividades, entregas, calificaciones y estados.
+El módulo académico concentra las entidades necesarias para gestionar materias, unidades, inscripciones, materiales, actividades, entregas y calificaciones.
 
 Entidades principales:
 
-`materia`: espacio curricular asociado opcionalmente a un docente.
+`materia`: espacio curricular asociado opcionalmente a un profesor.
+
+`unidad`: temario o módulo conceptual en el que se organiza una materia.
 
 `inscripcion`: vincula estudiantes con materias.
 
-`material`: recurso publicado en una materia.
+`material`: recurso publicado en una materia, opcionalmente asociado a una unidad.
 
-`actividad`: tarea o consigna asociada a una materia.
+`actividad`: tarea o consigna asociada a una materia, opcionalmente asociada a una unidad.
 
-`entrega`: entrega realizada por un estudiante.
+`entrega`: entrega realizada por un estudiante para una actividad.
 
-`nota`: calificación asociada a una entrega.
-
-`estado`: catálogo de estados posibles.
-
-`cambio_estado`: historial de estados de una entrega.
+`nota`: calificación y observaciones registradas por un profesor sobre una entrega.
 
 Relaciones principales:
 
-`docente 1 ─── 0..* materia`
+`profesor 1 ─── 0..* materia`
+
+`materia 1 ─── 0..* unidad`
 
 `materia 1 ─── 0..* inscripcion`
 
@@ -83,7 +79,11 @@ Relaciones principales:
 
 `materia 1 ─── 0..* material`
 
+`unidad 1 ─── 0..* material`
+
 `materia 1 ─── 0..* actividad`
+
+`unidad 1 ─── 0..* actividad`
 
 `actividad 1 ─── 0..* entrega`
 
@@ -91,63 +91,66 @@ Relaciones principales:
 
 `entrega 1 ─── 0..1 nota`
 
-`entrega 1 ─── 0..* cambio_estado`
+`profesor 1 ─── 0..* nota`
 
-`estado 1 ─── 0..* cambio_estado`
+Restricciones y detalles relevantes:
 
-Restricciones relevantes:
+`persona.rol_id`: clave foránea a `rol`.
 
-`inscripcion`: UNIQUE (`materia_id`, `estudiante_id`)
+`usuario.persona_id`: clave foránea única.
 
-`nota`: `entrega_id` único
+`administrador.persona_id`, `profesor.persona_id`, `estudiante.persona_id`: claves foráneas únicas.
 
-`estado.codigo`: único
+`inscripcion`: `materia_id` y `estudiante_id` actúan como FKs.
 
-`materia.docente_id`: nullable
+`nota.entrega_id`: referencia única a `entrega`.
 
-El estado actual de una entrega se determina mediante el registro vigente de `cambio_estado`, identificado por `fecha_fin = null`.
+`nota.profesor_id`: referencia nullable al profesor evaluador.
 
-## Notificaciones MongoDB
+## Módulo NoSQL / MongoDB
 
-El módulo de notificaciones se modela como colecciones MongoDB para permitir mensajes flexibles, individuales, masivos o asociados a eventos del sistema.
+El módulo NoSQL administra mensajes de notificación y la trazabilidad del historial de las entregas.
 
 Colecciones principales:
 
-`tipo_notificacion`: catálogo de tipos de notificación.
-`notificacion`: documento que representa un mensaje enviado a un usuario.
+`tipo_notificacion`: catálogo de tipos de notificación (nombre, plantilla, canal, activo).
 
-Campos clave de `notificacion`:
+`notificacion`: mensaje individual o masivo enviado a los usuarios.
 
-`tipo_notificacion_codigo`: referencia lógica al tipo de notificación.
+`historial_entrega`: trazabilidad de estados y cambios observados en las entregas de los alumnos.
 
-`usuario_destino_id`: usuario receptor.
+Campos y referencias lógicas:
 
-`usuario_origen_id`: usuario emisor, administrador, docente o sistema.
+`notificacion`:
+- `tipo_notificacion_codigo`: referencia lógica a `tipo_notificacion.codigo`.
+- `usuario_destino_id` y `usuario_origen_id`: referencias lógicas a `usuario.id` en PostgreSQL.
+- `referencia_tipo` y `referencia_id`: entidad funcional asociada.
 
-`referencia_tipo` y `referencia_id`: entidad funcional asociada.
-
-`alcance`: individual, materia, rol o todos.
-
-`leida` y `fecha_lectura`: control de lectura por destinatario.
-
+`historial_entrega`:
+- `entrega_id`: referencia lógica a `entrega.id` en PostgreSQL.
+- `actividad_id`: referencia lógica a `actividad.id` en PostgreSQL.
+- `usuario_id`: referencia lógica a `usuario.id` en PostgreSQL.
+- Almacena `estado_anterior`, `estado_nuevo`, `motivo_o_feedback` y `metadata`.
 
 Relaciones lógicas:
 
 `tipo_notificacion 1 - - - 0..* notificacion`
 
-`usuario 1 - - - 0..* notificacion como origen/destino`
+`usuario 1 - - - 0..* notificacion (origen/destino)`
 
-Estas relaciones no son claves foráneas físicas, sino referencias lógicas mediante IDs o códigos.
+`entrega 1 - - - 0..* historial_entrega`
 
-## Módulo Post-MVP
+## Módulo previsto Post-MVP
 
-El módulo de foro se documenta como funcionalidad prevista para una etapa posterior al MVP.
+El módulo de foro está documentado como funcionalidad prevista para una etapa posterior al MVP (Post-MVP) en PostgreSQL.
 
 Entidades principales:
 
-`foro`: espacio de discusión asociado a una materia.
-`publicacion`: publicación creada por un docente.
-`comentario`: comentario realizado por un estudiante sobre una publicación.
+`foro`: espacio de discusión asociado de forma única a una materia.
+
+`publicacion`: tema o entrada creada por un profesor dentro de un foro.
+
+`comentario`: respuesta realizada por un estudiante sobre una publicación.
 
 Relaciones principales:
 
@@ -155,7 +158,7 @@ Relaciones principales:
 
 `foro 1 ─── 0..* publicacion`
 
-`docente 1 ─── 0..* publicacion`
+`profesor 1 ─── 0..* publicacion`
 
 `publicacion 1 ─── 0..* comentario`
 
@@ -163,4 +166,4 @@ Relaciones principales:
 
 ## Conclusión técnica
 
-El DER combina PostgreSQL para datos estructurados y relacionales, MongoDB para notificaciones documentales y un módulo Post-MVP para foro. Esta separación permite mantener integridad relacional en la gestión académica y flexibilidad documental en el sistema de notificaciones.
+El DER actualizado combina PostgreSQL para la persistencia relacional principal (usuarios, estructura académica, actividades, entregas, notas y el módulo de foro Post-MVP) con MongoDB para la gestión flexible de notificaciones y la auditoría del historial de estados de las entregas (`historial_entrega`).
