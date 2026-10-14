@@ -9,7 +9,7 @@ A partir del **Sprint 3**, la calidad de **PROA Conecta** deja de gestionarse ex
 El proceso se integró al ciclo de desarrollo mediante las siguientes acciones de gestión:
 * **Milestone de GitHub:** Creación y seguimiento del Milestone correspondiente al Sprint 3.
 * **Issues:** Carga de cada caso de prueba principal y de los bugs detectados como *Issues* en el repositorio.
-* **Tablero Kanban actualizado:** Organizado bajo las columnas de *Product Backlog*, *To Do (Sprint Backlog)*, *In Progress*, *Testing (QA)* y *Done*. Puedes ver el progreso en nuestro [Tablero de Trello](https://trello.com/b/LQ1vamJP/proaconecta).
+
 
 ---
 
@@ -76,6 +76,5 @@ Durante la ejecución de las pruebas manuales correspondientes al Sprint 3, se c
 * **Product Backlog:** [PROAConecta Product Backlog](https://docs.google.com/spreadsheets/d/1S_7ra4yaFLOFd81bhOG_uv2uLfl-BdsA/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Planilla de Casos de Prueba:** [PROAConecta Test Cases principal](https://docs.google.com/spreadsheets/d/1_2D3ERwTIaAHLcqwtP3Mf9m4EKWEs1Mc/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Informe Técnico de Testing:** [Informe de testing sprint 3 PROAConecta](https://docs.google.com/document/d/1q550ILBBTQ7og-C-1BtjJEzaXskQliSY/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
-* **Tablero Ágil:** [Trello Board](https://trello.com/b/LQ1vamJP/proaconecta)
 
 * **Plan de Pruebas de Software:** [Plan de Pruebas de Software](https://docs.google.com/document/d/1fDsI19skLHwfI5lpOodejAeJp2rlEipi/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
