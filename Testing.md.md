@@ -77,3 +77,5 @@ Durante la ejecución de las pruebas manuales correspondientes al Sprint 3, se c
 * **Planilla de Casos de Prueba:** [PROAConecta Test Cases principal](https://docs.google.com/spreadsheets/d/1_2D3ERwTIaAHLcqwtP3Mf9m4EKWEs1Mc/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Informe Técnico de Testing:** [Informe de testing sprint 3 PROAConecta](https://docs.google.com/document/d/1q550ILBBTQ7og-C-1BtjJEzaXskQliSY/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Tablero Ágil:** [Trello Board](https://trello.com/b/LQ1vamJP/proaconecta)
+
+* **Plan de Pruebas de Software:** [Plan de Pruebas de Software](https://docs.google.com/document/d/1fDsI19skLHwfI5lpOodejAeJp2rlEipi/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
