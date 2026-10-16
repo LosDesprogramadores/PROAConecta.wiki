@@ -76,42 +76,47 @@ Durante la ejecución de las pruebas manuales correspondientes al Sprint 3, se c
 
 ---
 
-
 # 🧪 Documentación de Testing y Calidad - Sprint 4
 **Proyecto:** PROAConecta  
-**Fase:** Sprint 4 - Automatización y Accesibilidad  
-**Normativas aplicadas:** WCAG 2.2 Nivel AA (Accesibilidad web) y Pirámide de Testing.
-
----------------------------------------------------------------------------------------------------
-
-## 🎯 Objetivos del Sprint 4
-Durante este sprint, el equipo de QA se enfocó en evolucionar las pruebas manuales (Sprint 3) hacia una estrategia de automatización continua y en garantizar que la plataforma cumpla con los estándares internacionales de accesibilidad web.
+**Fase:** Sprint 4 - Automatización E2E y Accesibilidad  
+**Normativas aplicadas:** WCAG 2.2 Nivel AA (Accesibilidad web) y Testing End-to-End (Lógica de Negocio UI).
 
 ---
 
-## 1. 🤖 Estrategia de Automatización
-Se implementó la automatización de los flujos críticos del sistema utilizando diferentes herramientas según la capa de la aplicación:
+## 🎯 Objetivos del Sprint 4
+Durante este sprint, el equipo de QA se enfocó en evolucionar las pruebas funcionales manuales hacia una estrategia de automatización continua (E2E) y en garantizar que la plataforma cumpla con los estándares internacionales de accesibilidad web.
 
-### 1.1. Pruebas End-to-End (E2E) - Frontend Angular
-* **Framework:** Playwright (TypeScript)
-* **Alcance:** Validación de flujos de interfaz de usuario, inicio de sesión (Login) y redirección correcta a los dashboards según el control de acceso basado en roles (RBAC).
-* **Ubicación de los scripts:** Directorio 📂 `/e2e/tests/`
+---
 
-### 1.2. Pruebas de Integración y API - Backend Django REST Framework
-* **Frameworks:** `pytest` / Postman
-* **Alcance:** Verificación de endpoints (`/api/`), validación de respuestas HTTP, estructura de los JSON devueltos y seguridad (protección de datos sensibles de usuarios).
-* **Ubicación de evidencias:** Directorio 📂 `/backend/usuario/tests/` y `/tests/api/coleccion_postman.json`
+## 1. 🤖 Estrategia de Automatización (Pruebas E2E y Lógica de Negocio)
+Se implementó la automatización de los flujos críticos del sistema simulando la interacción de usuarios reales mediante el framework **Playwright**. Todos los scripts se encuentran alojados en el directorio 📂 `/e2e/tests/`.
+
+### Alcance de la Suite de Pruebas Automatizadas:
+La suite consta de múltiples archivos `.spec.ts` que validan las siguientes reglas de negocio:
+
+* 🔐 **Autenticación y Seguridad:**
+  * `auth.setup.ts`: Configuración global de inicio de sesión y persistencia de estado para roles (Administrador, Profesor, Estudiante).
+  * `login-bloqueo.spec.ts`: Validación de seguridad informática que comprueba el bloqueo de la cuenta ("demasiados intentos") tras superar el límite de ingresos fallidos.
+* 📚 **Gestión Académica y Calificaciones:**
+  * `profesor-estudiante-entregas.spec.ts`: Flujo end-to-end donde un profesor crea una actividad, el estudiante la entrega y el profesor la califica exitosamente.
+  * `calificaciones.spec.ts`: Validación de la vista de notas del estudiante y comprobación de la descarga correcta del boletín en formato PDF.
+  * `portada-material.spec.ts`: Verificación de la navegación dinámica a los recursos y unidades de estudio[.
+* 💬 **Comunicación y Notificaciones:**
+  * `mensajeria.spec.ts` y `mensajeria-hilo.spec.ts`: Validación de envío, recepción y visualización correcta del historial de hilos de chat entre profesores y estudiantes.
+  * `anuncios.spec.ts`: Comprobación de la publicación de anuncios dentro de una materia.
+  * `avisos-administrador.spec.ts`: Pruebas de notificaciones globales, incluyendo la lógica de "Avisos Programados" para fechas futuras.
 
 ---
 
 ## 2. ♿ Auditoría de Accesibilidad (WCAG 2.2 Nivel AA)
-Para asegurar que PROAConecta sea inclusivo y utilizable mediante tecnologías de asistencia, se ejecutó una auditoría combinada:
+Para asegurar que PROAConecta sea inclusivo y utilizable mediante tecnologías de asistencia, se ejecutó una auditoría combinada integrada directamente en la suite E2E:
 
 ### 2.1. Metodología de Pruebas
-1. **Escaneo Automatizado:** Se integró `@axe-core/playwright` para evaluar el DOM dinámico de la SPA y auditar contrastes, estructura HTML5 y landmarks.
-2. **Inspección Manual:** Se utilizó un checklist riguroso (`TC-ACC-01` a `TC-ACC-09`) para evaluar el orden del foco (teclado), nombres accesibles en elementos interactivos (aria-labels) y comportamiento bajo zoom al 200%.
+1. **Escaneo Automatizado:** Se desarrolló el script `accesibilidad.spec.ts` integrando `@axe-core/playwright`. Este test audita el DOM dinámico de la SPA comprobando contrastes, estructura HTML5 y landmarks en las vistas con sesión de Administrador y Estudiante.
+2. **Inspección Manual:** Se utilizó un checklist riguroso (`TC-ACC-01` a `TC-ACC-08`) para evaluar componentes visuales, el orden del foco (teclado) y comportamiento bajo zoom al 200%.
 
 ### 2.2. Artefactos y Evidencia Técnica
+
 Los reportes en formato `.json` generados automáticamente por `axe-core` se encuentran resguardados como evidencia técnica de las pruebas de contraste:
 [axe-estudiante-welcome.json](https://github.com/user-attachments/files/33557943/axe-estudiante-welcome.json)
 [axe-admin-materia-modal-alta.json](https://github.com/user-attachments/files/33557946/axe-admin-materia-modal-alta.json)
@@ -134,8 +139,6 @@ Como resultado de la auditoría de accesibilidad, se documentaron y trazaron for
 Todos los casos de prueba (funcionales, de seguridad y de accesibilidad), sus resultados y la vinculación con las Historias de Usuario (US) se encuentran detallados en la planilla maestra de QA:
 * 📊 **Excel de QA (Test Cases & Accesibilidad):** [Test Cases & Accesibilidad](https://docs.google.com/spreadsheets/d/1RsND5iyoiPT1D_qNbN9dqmpwNXtJypVT/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
 
----
-*Elaborado por el equipo de QA.*
 ---
 
 ## 🔗 Documentación y Enlaces de Referencia
