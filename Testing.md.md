@@ -70,11 +70,78 @@ Durante la ejecución de las pruebas manuales correspondientes al Sprint 3, se c
    * **Severidad:** Baja.
    * **Acción requerida:** Revisar la conexión del evento de borrado con el servicio HTTP y el endpoint correspondiente.
 
+
+**Proyecto:** PROAConecta  
+**Normativas aplicadas:** IEEE 829 (Plan de Pruebas) y WCAG 2.2 Nivel AA (Accesibilidad).
+
+---
+
+
+# 🧪 Documentación de Testing y Calidad - Sprint 4
+**Proyecto:** PROAConecta  
+**Fase:** Sprint 4 - Automatización y Accesibilidad  
+**Normativas aplicadas:** WCAG 2.2 Nivel AA (Accesibilidad web) y Pirámide de Testing.
+
+---------------------------------------------------------------------------------------------------
+
+## 🎯 Objetivos del Sprint 4
+Durante este sprint, el equipo de QA se enfocó en evolucionar las pruebas manuales (Sprint 3) hacia una estrategia de automatización continua y en garantizar que la plataforma cumpla con los estándares internacionales de accesibilidad web.
+
+---
+
+## 1. 🤖 Estrategia de Automatización
+Se implementó la automatización de los flujos críticos del sistema utilizando diferentes herramientas según la capa de la aplicación:
+
+### 1.1. Pruebas End-to-End (E2E) - Frontend Angular
+* **Framework:** Playwright (TypeScript)
+* **Alcance:** Validación de flujos de interfaz de usuario, inicio de sesión (Login) y redirección correcta a los dashboards según el control de acceso basado en roles (RBAC).
+* **Ubicación de los scripts:** Directorio 📂 `/e2e/tests/`
+
+### 1.2. Pruebas de Integración y API - Backend Django REST Framework
+* **Frameworks:** `pytest` / Postman
+* **Alcance:** Verificación de endpoints (`/api/`), validación de respuestas HTTP, estructura de los JSON devueltos y seguridad (protección de datos sensibles de usuarios).
+* **Ubicación de evidencias:** Directorio 📂 `/backend/usuario/tests/` y `/tests/api/coleccion_postman.json`
+
+---
+
+## 2. ♿ Auditoría de Accesibilidad (WCAG 2.2 Nivel AA)
+Para asegurar que PROAConecta sea inclusivo y utilizable mediante tecnologías de asistencia, se ejecutó una auditoría combinada:
+
+### 2.1. Metodología de Pruebas
+1. **Escaneo Automatizado:** Se integró `@axe-core/playwright` para evaluar el DOM dinámico de la SPA y auditar contrastes, estructura HTML5 y landmarks.
+2. **Inspección Manual:** Se utilizó un checklist riguroso (`TC-ACC-01` a `TC-ACC-09`) para evaluar el orden del foco (teclado), nombres accesibles en elementos interactivos (aria-labels) y comportamiento bajo zoom al 200%.
+
+### 2.2. Artefactos y Evidencia Técnica
+Los reportes en formato `.json` generados automáticamente por `axe-core` se encuentran resguardados como evidencia técnica de las pruebas de contraste:
+[axe-estudiante-welcome.json](https://github.com/user-attachments/files/33557943/axe-estudiante-welcome.json)
+[axe-admin-materia-modal-alta.json](https://github.com/user-attachments/files/33557946/axe-admin-materia-modal-alta.json)
+[axe-admin-materias-listado.json](https://github.com/user-attachments/files/33557950/axe-admin-materias-listado.json)
+
+---
+
+## 3. 🐛 Reporte de Incidencias (Bugs)
+Como resultado de la auditoría de accesibilidad, se documentaron y trazaron formalmente 3 incidencias (Issues) en el repositorio, listas para su corrección:
+
+| ID Bug | Tipo de Defecto | Severidad | Estado | Enlace al Ticket |
+| :--- | :--- | :---: | :---: | :--- |
+| **ACC-03** | Contraste insuficiente en subtítulos descriptivos administrativos (WCAG 1.4.3) | Serious | Abierto | [Ver Issue #1](https://github.com/LosDesprogramadores/PROAConecta/issues/370) |
+| **ACC-04** | Contraste insuficiente en metadatos de tarjetas dinámicas (WCAG 1.4.3) | Serious | Abierto | [Ver Issue #2](https://github.com/LosDesprogramadores/PROAConecta/issues/371) |
+| **ACC-05** | Ausencia de nombre accesible (`aria-label`) en botón del login (WCAG 4.1.2) | Serious | Abierto | [Ver Issue #3](https://github.com/LosDesprogramadores/PROAConecta/issues/372) |
+
+---
+
+## 4. 🔗 Matriz de Trazabilidad Maestra
+Todos los casos de prueba (funcionales, de seguridad y de accesibilidad), sus resultados y la vinculación con las Historias de Usuario (US) se encuentran detallados en la planilla maestra de QA:
+* 📊 **Excel de QA (Test Cases & Accesibilidad):** [https://docs.google.com/spreadsheets/d/1RsND5iyoiPT1D_qNbN9dqmpwNXtJypVT/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true]
+
+---
+*Elaborado por el equipo de QA.*
 ---
 
 ## 🔗 Documentación y Enlaces de Referencia
 * **Product Backlog:** [PROAConecta Product Backlog](https://docs.google.com/spreadsheets/d/1S_7ra4yaFLOFd81bhOG_uv2uLfl-BdsA/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Planilla de Casos de Prueba:** [PROAConecta Test Cases principal](https://docs.google.com/spreadsheets/d/1RsND5iyoiPT1D_qNbN9dqmpwNXtJypVT/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
 * **Informe Técnico de Testing:** [Informe de testing sprint 3 PROAConecta](https://docs.google.com/document/d/1q550ILBBTQ7og-C-1BtjJEzaXskQliSY/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
-
 * **Plan de Pruebas de Software:** [Plan de Pruebas de Software](https://docs.google.com/document/d/1fDsI19skLHwfI5lpOodejAeJp2rlEipi/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
+* **Informe de Accesibilidad:** [Informe de Accesibilidad: PROAConecta](https://docs.google.com/document/d/1oCYlsgnmev7h9rabiHcrOzfgBelwZ_D5VqKqfsQDhVg/edit?usp=sharing)
+
