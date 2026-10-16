@@ -132,7 +132,7 @@ Como resultado de la auditoría de accesibilidad, se documentaron y trazaron for
 
 ## 4. 🔗 Matriz de Trazabilidad Maestra
 Todos los casos de prueba (funcionales, de seguridad y de accesibilidad), sus resultados y la vinculación con las Historias de Usuario (US) se encuentran detallados en la planilla maestra de QA:
-* 📊 **Excel de QA (Test Cases & Accesibilidad):** [https://docs.google.com/spreadsheets/d/1RsND5iyoiPT1D_qNbN9dqmpwNXtJypVT/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true]
+* 📊 **Excel de QA (Test Cases & Accesibilidad):** [Test Cases & Accesibilidad](https://docs.google.com/spreadsheets/d/1RsND5iyoiPT1D_qNbN9dqmpwNXtJypVT/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
 
 ---
 *Elaborado por el equipo de QA.*
