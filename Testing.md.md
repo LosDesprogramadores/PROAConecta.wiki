@@ -147,4 +147,5 @@ Todos los casos de prueba (funcionales, de seguridad y de accesibilidad), sus re
 * **Informe Técnico de Testing:** [Informe de testing sprint 3 PROAConecta](https://docs.google.com/document/d/1q550ILBBTQ7og-C-1BtjJEzaXskQliSY/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Plan de Pruebas de Software:** [Plan de Pruebas de Software](https://docs.google.com/document/d/1fDsI19skLHwfI5lpOodejAeJp2rlEipi/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
 * **Informe de Accesibilidad:** [Informe de Accesibilidad: PROAConecta](https://docs.google.com/document/d/1oCYlsgnmev7h9rabiHcrOzfgBelwZ_D5VqKqfsQDhVg/edit?usp=sharing)
+* **Informe de ABP:** [Informe de Accesibilidad: PROAConecta](https://docs.google.com/document/d/1_NkxUF8rjmFLzu2mfLmcSVX42aSroOl31vKf60pvvyg/edit?tab=t.0)
 
