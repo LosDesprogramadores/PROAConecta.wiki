@@ -3,6 +3,196 @@
 Aquí vas a encontrar información clara y organizada sobre las principales ceremonias que guían nuestro proceso de desarrollo ágil, su propósito, frecuencia y cómo las aplicamos dentro del proyecto PROA Conecta.
 
 ---
+# Sprint 4
+
+## 🎯 Sprint Planning
+
+* ⏱ **Duración:** 3 semanas
+* 👥 **Participantes:** Alan, Marcelo, Tomás, Emilio, Julio, Maxi
+
+### Sprint Goal
+Integrar y consolidar las funcionalidades desarrolladas durante los sprints anteriores, realizar pruebas funcionales y de seguridad, corregir errores, mejorar la accesibilidad y preparar **PROA Conecta** para su despliegue y presentación final.
+
+---
+
+### 📋 Historias de Usuario y áreas de trabajo seleccionadas
+
+| US / Área | Título | Descripción |
+| :--- | :--- | :--- |
+| **US01** | Autenticación y Seguridad | Como usuario quiero iniciar sesión de forma segura y acceder únicamente a las funcionalidades correspondientes a mi rol. |
+| **US02 / US04** | Gestión de Docentes y Alumnos | Como administrador quiero gestionar docentes y alumnos para mantener actualizada la información de la institución. |
+| **US03** | Navegación Base | Como usuario autenticado quiero navegar entre los módulos del sistema de acuerdo con mis permisos. |
+| **US05** | Gestión de Materias | Como administrador quiero gestionar materias y sus datos asociados. |
+| **US08** | Gestión de Contenidos | Como docente quiero administrar materiales y recursos vinculados a mis materias. |
+| **US09** | Integración y Funcionalidades Complementarias | Como usuario quiero utilizar las funcionalidades complementarias del sistema de manera integrada. |
+| **QA** | Pruebas y Validación | Como equipo de desarrollo queremos verificar el funcionamiento del sistema y registrar los errores detectados. |
+| **DEVOPS** | Docker y Despliegue | Como equipo queremos ejecutar y desplegar la aplicación de forma reproducible. |
+| **DOC** | Documentación Final | Como equipo queremos mantener actualizada la documentación técnica, funcional y de pruebas del proyecto. |
+
+---
+
+### ⚙️ Tareas técnicas por área
+
+#### US01 - Autenticación y Seguridad
+* **Backend:** Revisión de autenticación mediante JWT, permisos por rol, protección de endpoints y controles de acceso.
+* **Frontend:** Validación de las rutas protegidas y de la navegación según el rol del usuario.
+* Revisión de los mecanismos de seguridad y de los errores relacionados con la autenticación.
+
+#### US02 y US04 - Gestión de Docentes y Alumnos
+* **Backend:** Revisión de los endpoints de administración y de los filtros por tipo de usuario.
+* **Frontend:** Integración de las vistas administrativas con los servicios de la API.
+* Validación de las operaciones de consulta, creación, modificación y eliminación según los permisos correspondientes.
+
+#### US03 - Navegación Base
+* **Frontend:** Revisión de la navegación general y de la coherencia entre las vistas.
+* Verificación de que cada usuario pueda acceder a los módulos habilitados para su rol.
+* Corrección de errores de navegación e integración detectados durante las pruebas.
+
+#### US05 - Gestión de Materias
+* **Backend:** Validación de los endpoints y de las relaciones entre materias y entidades asociadas.
+* **Frontend:** Revisión de los formularios, listados y operaciones administrativas.
+* Verificación de la consistencia de los datos intercambiados entre frontend y backend.
+
+#### US08 - Gestión de Contenidos y Materiales
+* Revisión de la gestión y consulta de materiales vinculados a las materias.
+* Validación de los permisos de acceso a los archivos y recursos.
+* Integración con los servicios de almacenamiento y persistencia correspondientes.
+
+#### Integración de funcionalidades complementarias
+* Revisión de la búsqueda avanzada, los filtros y la paginación.
+* Validación de las funcionalidades de comunicación en tiempo real mediante WebSockets.
+* Revisión de las notificaciones y de los mecanismos de comunicación entre usuarios.
+* Validación de la exportación de información a PDF y CSV, considerando los filtros aplicados.
+* Revisión de los registros de auditoría y de los mecanismos de protección de recursos.
+
+#### QA - Pruebas y Validación
+* Ejecución y revisión de los casos de prueba para los perfiles de administrador, docente y alumno.
+* Registro de errores e incidencias vinculados con las funcionalidades afectadas.
+* Validación de los flujos principales y de los permisos de acceso.
+* Revisión de las pruebas automatizadas y de los resultados obtenidos.
+* Auditoría de accesibilidad mediante herramientas como Lighthouse y axe-core, complementada con pruebas manuales.
+
+#### DEVOPS - Docker y Despliegue
+* Revisión de la configuración de Docker Compose y de los servicios necesarios para ejecutar el sistema.
+* Validación de las dependencias entre frontend, backend, PostgreSQL, MongoDB y Redis.
+* Revisión de las variables de entorno y de la configuración del entorno de despliegue.
+* Verificación del procedimiento de instalación y ejecución documentado en el README.
+
+#### DOC - Documentación Final
+* Actualización de la documentación técnica y funcional.
+* Revisión de las instrucciones de instalación y ejecución.
+* Organización de los casos de prueba, incidencias y resultados de validación.
+* Preparación de la documentación para la demostración y la entrega final.
+
+---
+
+## 🗣️ Daily Scrums — Sprint 4
+
+El seguimiento del sprint se centró en la integración de los módulos, la resolución de incidencias y la preparación de la entrega. Se mantuvo la necesidad de mejorar la comunicación entre los integrantes y de dejar registro de los avances y bloqueos.
+
+### Daily 1
+* **General:**
+  * Revisión de las tareas pendientes y de las incidencias registradas en el repositorio.
+  * Organización de prioridades para integrar las funcionalidades desarrolladas en los sprints anteriores.
+  * Distribución de las tareas relacionadas con frontend, backend, pruebas y despliegue.
+* **Frontend:**
+  * Revisión de las vistas principales y de la navegación por roles.
+  * Validación de la comunicación con los endpoints del backend.
+* **Backend:**
+  * Revisión de los endpoints, permisos y respuestas de la API.
+  * Identificación de los puntos que requerían pruebas adicionales.
+> **Estado general:** Organización del trabajo de integración y priorización de las funcionalidades principales.
+
+### Daily 2
+* **Integración:**
+  * Revisión de los flujos de autenticación y acceso según los roles.
+  * Validación de las funcionalidades de administración y gestión académica.
+  * Revisión de los servicios utilizados por las vistas del frontend.
+* **Pruebas:**
+  * Organización de los casos de prueba por perfil de usuario.
+  * Registro de errores detectados y vinculación con las incidencias correspondientes.
+> **Estado general:** Trabajo centrado en la integración funcional y en la detección de errores.
+
+### Daily 3
+* **Testing y accesibilidad:**
+  * Revisión de los resultados de las pruebas funcionales y de seguridad.
+  * Evaluación de la accesibilidad de las principales vistas.
+  * Identificación de problemas relacionados con el contraste, los controles accesibles y la navegación mediante teclado.
+* **DevOps:**
+  * Revisión de la configuración de Docker Compose y de los servicios necesarios para ejecutar la aplicación.
+  * Análisis de los problemas de compatibilidad entre la configuración de desarrollo y la de despliegue.
+> **Estado general:** Validación de los aspectos funcionales y técnicos necesarios para preparar la entrega.
+
+### Daily 4
+* **General:**
+  * Revisión global de las funcionalidades integradas.
+  * Organización de la documentación técnica y de las instrucciones de ejecución.
+  * Revisión de las incidencias pendientes y de los resultados registrados en las planillas de pruebas.
+  * Preparación de los elementos necesarios para la demostración final.
+> **Estado general:** Consolidación del trabajo del sprint y preparación de la entrega del proyecto.
+
+---
+
+## 🔍 Sprint Review — Sprint 4
+
+### Funcionalidades revisadas
+* Integración de los módulos principales de PROA Conecta.
+* Revisión de la autenticación y de los permisos por rol.
+* Validación de las vistas de administración y de las funcionalidades académicas.
+* Revisión de la búsqueda, los filtros y la paginación.
+* Validación de las funcionalidades de comunicación y notificaciones.
+* Revisión de la exportación de datos y del acceso a materiales.
+* Ejecución y organización de pruebas funcionales y de seguridad.
+* Evaluación de la accesibilidad de la interfaz.
+* Revisión de Docker Compose y del procedimiento de despliegue.
+* Actualización de la documentación del proyecto.
+
+### Observaciones
+La revisión del sprint permitió concentrar en una misma etapa las tareas de integración, validación y documentación. Las planillas de pruebas y las incidencias del repositorio sirvieron como instrumentos para organizar los errores detectados y orientar las tareas de corrección.
+
+---
+
+## 🔄 Sprint Retrospective — Sprint 4
+
+### ¿Qué salió bien?
+* ✅ Se mejoró la descomposición de tareas en comparación con sprints anteriores.
+* ✅ Se utilizaron incidencias para organizar y dar seguimiento a los errores y funcionalidades pendientes.
+* ✅ Se incorporaron revisiones mediante Pull Requests para mejorar el control de los cambios.
+* ✅ Se avanzó en la integración entre los distintos componentes del sistema.
+* ✅ Se utilizaron planillas de casos de prueba para organizar la validación de las funcionalidades.
+* ✅ Se identificó la importancia de la accesibilidad y de la seguridad como parte de la calidad del producto.
+* ✅ Se reforzó la necesidad de documentar los procedimientos de instalación, ejecución y despliegue.
+
+### ¿Qué hicimos mal?
+* ❌ La comunicación entre los integrantes continuó siendo irregular.
+* ❌ Algunos avances y bloqueos no se informaron con suficiente anticipación.
+* ❌ La integración entre frontend, backend y despliegue requirió mayor coordinación.
+* ❌ La configuración de Docker y del entorno de publicación presentó dificultades.
+* ❌ La cantidad de incidencias y tareas pendientes dificultó la priorización del trabajo.
+* ❌ Algunas validaciones y correcciones necesitaron más tiempo del previsto.
+* ❌ La documentación y las pruebas demandaron una mayor coordinación con las tareas de desarrollo.
+
+### Acciones para futuros sprints
+* 📌 Mantener una comunicación periódica sobre avances, bloqueos y tareas pendientes.
+* 📌 Dividir las tareas grandes en actividades más pequeñas y verificables.
+* 📌 Definir responsables, plazos y criterios de aceptación claros.
+* 📌 Mantener las revisiones mediante Pull Requests antes de integrar cambios.
+* 📌 Actualizar regularmente el Product Backlog y el estado de las incidencias.
+* 📌 Incorporar las pruebas y la documentación durante todo el desarrollo.
+* 📌 Verificar la configuración de Docker y el procedimiento de despliegue con anticipación.
+* 📌 Mantener la trazabilidad entre requisitos, historias de usuario, funcionalidades, pruebas e incidencias.
+* 📌 Registrar los resultados de las pruebas y distinguir entre casos aprobados, fallidos y pendientes de ejecución.
+
+---
+
+## 🏁 Conclusión
+
+El **Sprint 4** se orientó a la integración de las funcionalidades, la validación del sistema y la preparación de **PROA Conecta** para su entrega final. El trabajo permitió reunir las tareas desarrolladas durante los sprints anteriores y abordar aspectos importantes relacionados con la calidad, la accesibilidad, la seguridad, el despliegue y la documentación.
+
+A nivel organizativo, se reforzó el uso de incidencias y Pull Requests como herramientas de seguimiento y control del trabajo. Sin embargo, persistieron desafíos vinculados con la comunicación, la coordinación entre áreas y la administración de las tareas pendientes. Estas experiencias constituyen una base para evaluar el proceso de desarrollo y mejorar la planificación y el trabajo colaborativo en futuros proyectos.
+
+
+---
 
 ## Sprint 3
 
