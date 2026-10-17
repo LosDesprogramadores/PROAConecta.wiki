@@ -136,4 +136,70 @@ El seguimiento cronológico de las tareas, la reprogramación de semanas y el es
 
 ---
 
+<details open>
+<summary><h2>📄 Reporte Ejecutivo de Cierre: Sprint 4</h2></summary>
+
+### 📋 Información General
+
+| Parámetro | Detalle |
+| :--- | :--- |
+| **Proyecto** | PROA Conecta |
+| **Periodo** | Octubre de 2026 (Sprint 4 — 4 semanas) |
+| **Integrantes** | Alan Darel Marini, Carlos Maximiliano Scarpatti Vazquez, Julio Martin, Tomás Monton, Emilio Romero, Marcelo Portillo |
+| **Sprint Goal** | Integrar y consolidar las funcionalidades desarrolladas durante los sprints anteriores, realizar pruebas funcionales y de seguridad, corregir errores, mejorar la accesibilidad y preparar PROA Conecta para su despliegue y presentación final. |
+
+---
+
+### 1. Planificación vs. Logros del Sprint
+
+Durante el Sprint 4 el enfoque principal se alejó del desarrollo de nuevas características para centrarse en la integración, consolidación de módulos, testing (QA) y despliegue (DevOps). A continuación se detalla el cumplimiento de las áreas de trabajo:
+
+| US / Área | Título / Alcance | Implementación Técnica Realizada | Estado |
+| :---: | :--- | :--- | :---: |
+| **US01 & US03** | Autenticación, Seguridad y Navegación | **Backend/Frontend:** Revisión de autenticación JWT, protección de endpoints, permisos por rol y validación de rutas protegidas según el módulo habilitado. | `COMPLETADO` |
+| **US02, US04 & US05** | Gestión Administrativa y Académica | **Backend/Frontend:** Consolidación de vistas con la API para consulta, creación, modificación y eliminación de Docentes, Alumnos y Materias, verificando consistencia de datos. | `COMPLETADO` |
+| **US08 & US09** | Contenidos y Funcionalidades Integradas | **Full Stack:** Revisión de acceso a materiales, websockets, notificaciones, filtros avanzados y exportación de información a PDF y CSV. | `COMPLETADO` |
+| **QA & DOC** | Pruebas, Validación y Documentación Final | **QA/DOC:** Ejecución de casos de prueba, auditoría de accesibilidad (Lighthouse, axe-core/WAVE), y actualización de documentación técnica/funcional. | `COMPLETADO` |
+| **DEVOPS** | Docker y Despliegue | **Infraestructura:** Configuración de Docker Compose, validación de dependencias (PostgreSQL, MongoDB, Redis) y variables de entorno para despliegue reproducible. | `COMPLETADO` |
+
+---
+
+### 2. Problemas Surgidos y Desafíos Técnicos
+
+> [!WARNING]
+> **Imprevisto Principal: Integración de Entornos y Despliegue en Docker**
+> 
+> Durante la fase de consolidación, la integración conjunta entre frontend, backend y el entorno de publicación generó fricciones. La configuración de Docker Compose presentó dificultades y problemas de compatibilidad entre el entorno de desarrollo y el de despliegue, sumado a que la gran cantidad de incidencias dificultó la priorización inicial del trabajo.
+> 
+> **Solución aplicada:** Se reforzó el uso de incidencias (issues) y planillas de casos de prueba para organizar y rastrear los errores. Se implementó estrictamente el flujo de revisiones mediante **Pull Requests (PR)** para controlar los cambios antes de su integración.
+
+---
+
+### 3. Tareas Pendientes, Deuda Técnica y Causas
+
+- **Comunicación Irregular:** La comunicación entre los integrantes continuó presentando baches; algunos avances y bloqueos (especialmente en la integración) no se informaron con la anticipación necesaria.
+- **Tiempos de Corrección Subestimados:** Ciertas validaciones funcionales, de seguridad y la resolución de errores estructurales requirieron más tiempo del previsto originalmente.
+- **Sincronización de Tareas Transversales:** Las actividades de documentación final y el diseño de pruebas exhaustivas demandaron un esfuerzo de coordinación mayor al estimado en paralelo a las tareas de desarrollo y fix de bugs.
+
+---
+
+### 4. Lecciones Aprendidas y Acciones Correctoras (Para futuros proyectos)
+
+| Debilidades Detectadas en Retrospectiva | Acciones a Mantener e Incorporar |
+| :--- | :--- |
+| ❌ Comunicación irregular y reporte tardío de bloqueos. | 📌 **Comunicación Periódica:** Mantener seguimiento activo sobre avances, bloqueos y tareas pendientes definiendo responsables y plazos claros. |
+| ❌ Dificultad para priorizar un alto volumen de incidencias y tareas. | 📌 **Descomposición de Tareas:** Dividir tareas grandes en actividades más pequeñas y verificables (tallas de ropa) con criterios de aceptación claros. |
+| ❌ Fricciones en la integración del código y problemas de infraestructura. | 📌 **Control de Cambios Temprano:** Mantener obligatoriamente revisiones mediante Pull Requests y verificar la configuración de Docker/despliegue con anticipación. |
+| ❌ Pruebas y documentación relegadas al final del flujo. | 📌 **Trazabilidad y QA Continuo:** Incorporar pruebas y documentación durante todo el ciclo de desarrollo, registrando resultados (aprobados, fallidos, pendientes). |
+
+---
+
+### 5. Cronograma y Seguimiento del Proyecto
+
+El seguimiento cronológico de las tareas, la reprogramación de semanas y el estado del backlog se encuentran documentados en el diagrama de Gantt del equipo:
+
+📊 **[Ver Diagrama de Gantt del Proyecto (Google Sheets)](https://docs.google.com/spreadsheets/d/1t_hPGU_5z2sEl9CAk6NEPQPHgITvLz-M0Q7t7xo7rpU/edit?gid=0#gid=0)**
+
+</details>
+
 **Reporte generado por el equipo Los Desprogramadores — PROA Conecta · ISPC 2026**
