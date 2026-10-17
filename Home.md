@@ -13,6 +13,8 @@ Bienvenidos a PROA Conecta wiki!
 - Full Stack II
 - Gestión de Proyectos
 - Ingeniería de Software
+- Verificación y Validación de Programas
+
 
 ---
 
