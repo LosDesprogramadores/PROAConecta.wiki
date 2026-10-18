@@ -154,4 +154,4 @@ El formato sigue una estructura basada en [Keep a Changelog](https://keepachange
 
 - **Errores residuales:** Existen fallos menores en casos de borde (*edge cases*) y detalles estéticos que quedan identificados y documentados para futuras iteraciones o versiones de mantenimiento.
 - **Optimizaciones de rendimiento:** Se identificaron oportunidades de mejora en la carga inicial de componentes pesados en el frontend y en la consulta de historiales de mensajes largos.
-- **Modelos en MongoDB:** Pendiente profundizar en la migración completa de esquemas di
+- **Modelos en MongoDB:** Pendiente profundizar en la migración completa de esquemas dinámicos para auditoría y logs en producciones futuras.
