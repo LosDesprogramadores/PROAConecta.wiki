@@ -1,4 +1,4 @@
-# Changelog
+# Changelog Proyecto ProaConecta
 
 Todos los cambios relevantes de PROA Conecta se documentarán en este archivo.
 
@@ -110,12 +110,48 @@ El formato sigue una estructura basada en [Keep a Changelog](https://keepachange
 
 ---
 
-## [Unreleased]
+## [1.0.0-beta] - Octubre / Noviembre 2026
 
 ### Added
 
+#### Comunicación y Notificaciones
+- **Mensajería privada:** Implementación del módulo de mensajes directos para la comunicación entre usuarios.
+- **Anuncios académicos:** Canal de comunicación institucional para la publicación y difusión de avisos generales y por materia.
+- **Servicio de correo electrónico (Mailing):**
+  - Implementación del flujo de recuperación de contraseña vía correo electrónico (*Forgot Password*).
+  - Envío automático de credenciales iniciales (contraseña genérica) al registrar un nuevo usuario para su primer acceso.
+
+#### Gestión Académica y Evaluaciones (Docente)
+- **Carga de actividades y material:** Capacidades extendidas para que el docente adjunte material didáctico a las actividades planteadas.
+- **Gestión de entregas:** Módulo de recepción de entregas de alumnos en tiempo real.
+- **Ciclo de evaluación:** Herramientas para el cierre de actividades, asignación de calificaciones y retroalimentación (*devolución*) individual.
+
+#### Experiencia del Alumno
+- **Panel de inscripciones:** Visualización unificada de las actividades correspondientes a las materias en las que el alumno está inscripto.
+- **Calendario académico interactivo:** Vista de calendario para el seguimiento de fechas límite y recordatorio de entregas pendientes.
+
+#### Despliegue y Calidad de Software (QA)
+- **Deployment:** Despliegue del entorno de Frontend en servidor/plataforma de producción.
+- **Estrategia de testing:** Incorporación y ejecución de suites de pruebas funcionales manuales y pruebas automatizadas (E2E / Unitarias) para validar flujos críticos.
+
+---
+
 ### Changed
+
+- Consolidación de la arquitectura global del sistema permitiendo la integración completa del flujo educativo (Inscripción $\rightarrow$ Cursada $\rightarrow$ Entrega $\rightarrow$ Evaluación).
+- Optimización de los tiempos de respuesta e integración entre las vistas de Angular deployadas y la API del backend.
+
+---
 
 ### Fixed
 
-### Removed
+- Corrección de bugs menores reportados durante la ejecución de las suites de pruebas automatizadas y manuales sobre los módulos de entregas y autenticación.
+- Ajustes en el flujo de envío de correos electrónicos para evitar bloqueos y asegurar la recepción correcta en bandeja de entrada.
+
+---
+
+### Known Issues & Deuda Técnica
+
+- **Errores residuales:** Existen fallos menores en casos de borde (*edge cases*) y detalles estéticos que quedan identificados y documentados para futuras iteraciones o versiones de mantenimiento.
+- **Optimizaciones de rendimiento:** Se identificaron oportunidades de mejora en la carga inicial de componentes pesados en el frontend y en la consulta de historiales de mensajes largos.
+- **Modelos en MongoDB:** Pendiente profundizar en la migración completa de esquemas di
