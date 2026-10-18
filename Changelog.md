@@ -110,7 +110,7 @@ El formato sigue una estructura basada en [Keep a Changelog](https://keepachange
 
 ---
 
-## [1.0.0-beta] - Octubre / Noviembre 2026
+## [1.0.0-beta] - Octubre 2026
 
 ### Added
 
