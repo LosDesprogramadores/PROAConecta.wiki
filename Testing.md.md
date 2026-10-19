@@ -67,6 +67,21 @@ Todos los casos de prueba (funcionales, de seguridad y de accesibilidad), sus re
 
 ---
 
+## 5. 🧪 Pruebas de API (Caja Negra - Postman y Newman)
+
+El proyecto incluye una colección de pruebas automatizadas para verificar el cumplimiento del contrato de la API, flujos CRUD encadenados, aserciones y pruebas negativas (códigos 400 y 401).
+
+### Requisitos previos
+* Tener Node.js instalado globalmente.
+* Tener instalado Newman y los reporteros:
+  ```bash
+  npm install -g newman newman-reporter-htmlextra
+
+Acceso al archivo ZIP con resultados 
+[tests.zip](https://github.com/user-attachments/files/33652468/tests.zip)
+
+---
+
 ## 🔗 Documentación y Enlaces de Referencia
 * **Product Backlog:** [PROAConecta Product Backlog](https://docs.google.com/spreadsheets/d/1S_7ra4yaFLOFd81bhOG_uv2uLfl-BdsA/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
 * **Planilla de Casos de Prueba:** [PROAConecta Test Cases principal](https://docs.google.com/spreadsheets/d/1RsND5iyoiPT1D_qNbN9dqmpwNXtJypVT/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
