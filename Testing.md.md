@@ -15,8 +15,9 @@ cd PROAConecta
 
 # Configurar el archivo de variables de entorno
 cp backend/.env.example backend/.env
-# 💡 NOTA: Copiar aquí el contenido del archivo [.env](https://docs.google.com/document/d/1X8MHLKYs3o8bKBt_33szi3pHIcnWOm4Iq6eaweHW0Dk/edit?usp=sharing) provisto para la cátedra
 ```
+Copiar aquí el contenido del archivo [.env](https://docs.google.com/document/d/1X8MHLKYs3o8bKBt_33szi3pHIcnWOm4Iq6eaweHW0Dk/edit?usp=sharing) provisto para la cátedra
+
 
 ---
 
@@ -66,13 +67,12 @@ npx playwright install
 # Ejecutar la suite completa de pruebas en modo headless (consola)
 npx playwright test
 
-# Se genera archivo con los test, video, fotos y demás en http://localhost:9323/
-[Playwright Test Report.pdf](https://github.com/user-attachments/files/33657496/Playwright.Test.Report.pdf)
-
-
 # (Opcional) Abrir la interfaz interactiva gráfica para debugging paso a paso
 npx playwright test --ui
 ```
+Se genera archivo con los test, video, fotos y demás en http://localhost:9323/
+[Playwright Test Report.pdf](https://github.com/user-attachments/files/33657496/Playwright.Test.Report.pdf)
+
 
 # 🧪 Documentación de Testing y Calidad - Sprint 4
 **Proyecto:** PROAConecta  
