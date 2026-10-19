@@ -1,7 +1,84 @@
+# 🧪 Guía de Despliegue Local y Ejecución de Pruebas
+
+Seguí este paso a paso ordenado para clonar el proyecto, levantar la infraestructura con Docker y ejecutar la suite completa de pruebas (API y End-to-End).
+
+---
+
+## 1. Clonar el Repositorio y Configurar el Entorno
+
+Ejecutá los siguientes comandos en tu terminal para descargar el código fuente y preparar las variables de entorno necesarias:
+
+```bash
+# Clonar el repositorio oficial
+git clone https://github.com/LosDesprogramadores/PROAConecta/
+cd PROAConecta
+
+# Configurar el archivo de variables de entorno
+cp backend/.env.example backend/.env
+# 💡 NOTA: Copiar aquí el contenido del archivo [.env](https://docs.google.com/document/d/1X8MHLKYs3o8bKBt_33szi3pHIcnWOm4Iq6eaweHW0Dk/edit?usp=sharing) provisto para la cátedra
+```
+
+---
+
+## 2. Pruebas de API (Newman & Postman)
+
+Las pruebas de integración de la API se gestionan desde la raíz del proyecto y se ejecutan contra los contenedores de Docker.
+
+```bash
+# Cambiar a la rama de testing y configurar el directorio seguro si es necesario
+git checkout testing
+git config --global --add safe.directory 'TU/RUTA'
+git checkout testing (si tuviste que aprobarlo primero)
+
+# Instalar Newman y el generador de reportes HTML como dependencias de desarrollo
+npm install --save-dev newman newman-reporter-htmlextra
+
+# Construir y levantar todos los servicios de la infraestructura
+docker compose up --build
+
+# Ejecutar la colección de pruebas de API con Newman
+newman run tests/api/PROAConecta_API.postman_collection.json \
+  -e tests/api/PROAConecta_Local.postman_environment.json \
+  -r cli,htmlextra,junit \
+  --reporter-htmlextra-export tests/api/reporte.html \
+  --reporter-junit-export tests/api/reporte-junit.xml
+```
+
+> 📂 **Resultados:** Podés revisar los reportes interactivos generados directamente dentro de la carpeta `tests/api/`.
+
+---
+
+## 3. Pruebas End-to-End (Playwright & Accesibilidad)
+
+Para evitar conflictos de dependencias en Node, el entorno de pruebas de interfaz está aislado por completo dentro del directorio `e2e/`.
+
+```bash
+# Navegar al subdirectorio dedicado a pruebas E2E
+cd e2e
+
+# Instalar los paquetes base del subproyecto y herramientas de accesibilidad
+npm install
+npm install -D @axe-core/playwright
+
+# Descargar los binarios de los navegadores oficiales de Playwright
+npx playwright install
+
+# Ejecutar la suite completa de pruebas en modo headless (consola)
+npx playwright test
+
+# Se genera archivo con los test, video, fotos y demás en http://localhost:9323/
+[Playwright Test Report.pdf](https://github.com/user-attachments/files/33657496/Playwright.Test.Report.pdf)
+
+
+# (Opcional) Abrir la interfaz interactiva gráfica para debugging paso a paso
+npx playwright test --ui
+```
+
 # 🧪 Documentación de Testing y Calidad - Sprint 4
 **Proyecto:** PROAConecta  
 **Fase:** Sprint 4 - Automatización E2E y Accesibilidad  
 **Normativas aplicadas:** WCAG 2.2 Nivel AA (Accesibilidad web) y Testing End-to-End (Lógica de Negocio UI).
+
 
 ---
 
