@@ -55,6 +55,10 @@ Como resultado de la auditoría de accesibilidad, se documentaron y trazaron for
 | **ACC-04** | Contraste insuficiente en metadatos de tarjetas dinámicas (WCAG 1.4.3) | Serious | Abierto | [Ver Issue #2](https://github.com/LosDesprogramadores/PROAConecta/issues/371) |
 | **ACC-05** | Ausencia de nombre accesible (`aria-label`) en botón del login (WCAG 4.1.2) | Serious | Abierto | [Ver Issue #3](https://github.com/LosDesprogramadores/PROAConecta/issues/372) |
 
+En los siguientes ZIP veremos test que pasaron ok, como test que fallaron.
+[test-results B.zip](https://github.com/user-attachments/files/33649200/test-results.B.zip)
+[test-results A.zip](https://github.com/user-attachments/files/33649204/test-results.A.zip)
+
 ---
 
 ## 4. 🔗 Matriz de Trazabilidad Maestra
