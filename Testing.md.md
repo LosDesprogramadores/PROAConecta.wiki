@@ -167,4 +167,5 @@ Acceso al archivo ZIP con resultados
 * **Informe de Accesibilidad:** [Informe de Accesibilidad: PROAConecta](https://docs.google.com/document/d/1oCYlsgnmev7h9rabiHcrOzfgBelwZ_D5VqKqfsQDhVg/edit?usp=sharing)
 * **Informe de ABP:** [Informe de ABP: PROAConecta](https://docs.google.com/document/d/1_NkxUF8rjmFLzu2mfLmcSVX42aSroOl31vKf60pvvyg/edit?tab=t.0)
 * **Informe de API SWAGGER:** [Informe de Api Swagger: PROAConecta](https://github.com/LosDesprogramadores/PROAConecta/wiki/API-SWAGGER-DOCUMENTACI%C3%93N-DE-ENDPOINTS)
+* **Poster ABP:** [Poster del ABP](https://drive.google.com/file/d/1WfIhpxvNRRM-LNv9Yb1_XyaYpSV9pt_w/view)
 
